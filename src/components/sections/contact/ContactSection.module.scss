@@ -1,0 +1,92 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.contactSection {
+  max-width: 1200px;
+  padding-bottom: 80px;
+  margin: 0 auto;
+  font-family: $velaSans;
+
+  @media (max-width: 1300px) {
+    max-width: 1000px;
+  }
+
+  @media (max-width: 1100px) {
+    max-width: 900px;
+  }
+
+  @media (max-width: 990px) {
+    max-width: 90%;
+    padding-bottom: 48px;
+  }
+
+  @media (max-width: 660px) {
+    padding-top: 0;
+    margin-top: 40px;
+  }
+
+  h1 {
+    font-size: 64px;
+    line-height: 72px;
+    font-weight: 400;
+    margin-bottom: 24px;
+
+    @media (max-width: 990px) {
+      font-size: 32px;
+      line-height: 40px;
+    }
+  }
+
+  h2 {
+    font-size: 40px;
+    line-height: 40px;
+    font-weight: 400;
+
+    @media (max-width: 990px) {
+      font-size: 24px;
+      line-height: 24px;
+    }
+  }
+
+  label,
+  p {
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 500;
+  }
+
+  .header {
+    max-width: 670px;
+    p {
+      font-size: 20px;
+      line-height: 32px;
+      font-weight: 400;
+
+      @media (max-width: 990px) {
+        font-size: 16px;
+        line-height: 27px;
+      }
+    }
+    margin-bottom: 48px;
+  }
+
+  .formContainer {
+    height: 1220px;
+    background-color: $c_white;
+    border-radius: 20px;
+    background-image: url("/images/form-background.webp");
+    background-repeat: no-repeat;
+    background-position: right top;
+    padding-left: 48px;
+
+    @media (max-width: 1300px) {
+      background-size: 400px 600px;
+    }
+
+    @media (max-width: 990px) {
+      background-image: none;
+      padding-right: 48px;
+      min-height: 1150px;
+    }
+  }
+}

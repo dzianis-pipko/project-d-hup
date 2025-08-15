@@ -1,0 +1,79 @@
+@import "@/app/scss/utils/variables";
+
+.faqWrap {
+  max-width: 980px;
+  margin: 0 auto;
+  font-family: $velaSans;
+  margin-top: 40px;
+
+  h1 {
+    color: $c_black;
+    text-align: left;
+    font-family: $velaSans;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 72px;
+    margin-bottom: 40px;
+
+    @media (max-width: 990px) {
+      font-size: 32px;
+      line-height: 32px;
+      margin-top: 20px;
+      margin-bottom: 32px;
+    }
+  }
+  p {
+    font-family: $velaSans;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 30px;
+  }
+
+  .description {
+    max-width: 100%;
+    margin-bottom: 48px;
+
+    @media (max-width: 990px) {
+      margin-bottom: 32px;
+    }
+  }
+
+  .questionWrap {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 120px;
+
+    & > div:nth-of-type(2) {
+      margin-top: 64px;
+    }
+
+    @media (max-width: 990px) {
+      margin-bottom: 41px;
+    }
+
+    li > div:nth-of-type(1) p {
+      font-size: 20px;
+    }
+
+    li > div:nth-of-type(2) p {
+      font-size: 16px;
+    }
+
+    .title {
+      font-size: 40px;
+      font-weight: 500;
+      font-style: normal;
+      letter-spacing: 0px;
+      text-align: left;
+      line-height: 52px;
+      margin-bottom: 10px;
+
+      @media (max-width: 990px) {
+        font-size: 24px;
+        line-height: 32px;
+        margin-bottom: 32px;
+      }
+    }
+  }
+}

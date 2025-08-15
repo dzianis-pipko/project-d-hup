@@ -1,0 +1,42 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.articleWarp {
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 57px;
+
+  @media (max-width: 990px) {
+    min-height: 86px;
+    margin-top: 24px;
+  }
+
+  @media (max-width: 350px) {
+    margin-top: 34px;
+  }
+
+  & > div:first-of-type {
+    margin-bottom: 16px;
+  }
+
+  @media (max-width: 990px) {
+    flex-direction: column;
+  }
+
+  .icons {
+    display: flex;
+    flex-direction: row;
+    & > img:not(:nth-last-of-type(1)) {
+      margin-right: 8px;
+    }
+  }
+
+  .title {
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: 500;
+    font-family: $velaSans;
+  }
+}

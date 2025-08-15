@@ -1,0 +1,221 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.aboutUsSection {
+  margin-bottom: 141px;
+
+  @media (max-width: 650px) {
+    margin-bottom: 64px;
+  }
+}
+.aboutUsSectionWrap {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+
+  @media (max-width: 1280px) {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.left {
+  // width: 50%;
+  @media (max-width: 1280px) {
+    width: 100%;
+    margin-bottom: 64px;
+  }
+
+  .aboutTitle {
+    font-size: 64px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0px;
+    text-align: left;
+    line-height: 72px;
+    margin-bottom: 56px;
+    @media (max-width: 1280px) {
+      text-align: center;
+    }
+    @media (max-width: 650px) {
+      font-size: 33px;
+      line-height: 1.1;
+      text-align: left;
+      margin-bottom: 24px;
+    }
+  }
+  .aboutDesc {
+    font-size: 18px;
+    font-weight: 500;
+    font-style: normal;
+    letter-spacing: 0px;
+    text-align: left;
+    line-height: 30px;
+    margin-bottom: 32px;
+    max-width: 476px;
+
+    @media (max-width: 1280px) {
+      max-width: 100%;
+      text-align: center;
+    }
+
+    @media (max-width: 650px) {
+      font-size: 18px;
+      text-align: left;
+      margin-bottom: 32px;
+      line-height: 30px;
+    }
+
+    &:last-child {
+      margin-bottom: 0px;
+    }
+  }
+}
+
+.right {
+  // width: 50%;
+  max-width: 580px;
+  position: relative;
+  @media (max-width: 1280px) {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .aboutTopDecorIcon {
+    width: 501px;
+    height: 281px;
+    position: absolute;
+    right: -147px;
+    top: 28px;
+    z-index: 1;
+
+    @media (max-width: 1280px) {
+      right: 29px;
+      top: 28px;
+    }
+    @media (max-width: 1100px) {
+      right: 29px;
+      top: 28px;
+    }
+    @media (max-width: 650px) {
+      right: -83px;
+      top: -49px;
+    }
+  }
+  .aboutBottomDecorIcon {
+    width: 501px;
+    height: 281px;
+    position: absolute;
+    left: -180px;
+    bottom: -91px;
+    z-index: 1;
+
+    @media (max-width: 1280px) {
+      left: 21px;
+      bottom: -108px;
+    }
+    @media (max-width: 1100px) {
+      left: 21px;
+      bottom: -108px;
+    }
+    @media (max-width: 650px) {
+      left: -121px;
+      bottom: -105px;
+    }
+  }
+  .missionTitle {
+    font-size: 64px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0px;
+    text-align: left;
+    line-height: 72px;
+    margin-bottom: 56px;
+    position: relative;
+    z-index: 2;
+    .missionDecor {
+      font-weight: 700;
+    }
+
+    @media (max-width: 1280px) {
+      text-align: center;
+    }
+    @media (max-width: 650px) {
+      font-size: 33px;
+      text-align: left;
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+  }
+}
+
+.missionCards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  position: relative;
+  z-index: 2;
+
+  @media (max-width: 1280px) {
+    width: 670px;
+    margin: 0 auto;
+    justify-content: center;
+  }
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+
+  @media (max-width: 650px) {
+    gap: 8px;
+  }
+  .missionCard {
+    width: 282px;
+    height: 254px;
+    align-self: start;
+    border-radius: 16px;
+    box-shadow:
+      0px 0px 44px 14px rgba(0, 0, 0, 0.03) inset,
+      0px 12px 36px rgba(0, 0, 0, 0.077348);
+    background-color: $c_white;
+    padding: 32px;
+
+    @media (max-width: 650px) {
+      padding: 24px 26px;
+    }
+
+    @media (max-width: 635px) {
+      width: 100%;
+      height: auto;
+    }
+    @media (max-width: 440px) {
+      width: 100%;
+      min-height: 214px;
+    }
+
+    .imageWrap {
+      margin-bottom: 16px;
+      .image {
+        width: 57px;
+        height: 53px;
+      }
+    }
+    .missionTitle {
+      font-size: 24px;
+      font-weight: 700;
+      font-style: normal;
+      letter-spacing: 0px;
+      text-align: left;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .missionDesc {
+      font-size: 14px;
+      font-weight: 500;
+      font-style: normal;
+      letter-spacing: 0px;
+      text-align: left;
+      line-height: 24px;
+    }
+  }
+}

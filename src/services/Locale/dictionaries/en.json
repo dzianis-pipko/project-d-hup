@@ -1,0 +1,962 @@
+{
+  "pages": {
+    "prices": {
+      "name": "Prices"
+    },
+    "products": {
+      "name": "Products",
+      "sale-booster": {
+        "name": "Sales Booster",
+        "amazon": {
+          "name": "Amazon"
+        },
+        "ebay": {
+          "name": "Ebay"
+        },
+        "etsy": {
+          "name": "Etsy"
+        },
+        "shopee": {
+          "name": "Shopee"
+        }
+      }
+    },
+    "try-for-free": {
+      "name": "Try for free"
+    },
+    "faq": {
+      "name": "FAQ"
+    },
+    "blogs": {
+      "name": "Blog",
+      "blog": {
+        "name": "Article"
+      }
+    },
+    "contact": {
+      "name": "Contact us"
+    }
+  },
+  "MainSection": {
+    "title": {
+      "part1": "Unlock Your Potential ⚡️ Empowering",
+      "part2": "Innovators",
+      "part3": " and",
+      "part4": "Visionaries",
+      "part5": " of All Sizes"
+    },
+    "descriptionWrap": {
+      "title": "Free your Routine",
+      "description": "Bridging the Gap Between Innovation, Expertise, and Excellence – for Everyone."
+    },
+    "cardThird": {
+      "title": "Powered by AI",
+      "sale-booster": "Sales Booster",
+      "booster-sales": "Doc Processing",
+      "cv-builder": "CV Builder",
+      "wizze-chat": "Wizze Chat"
+    }
+  },
+  "AiDriven": {
+    "title": {
+      "part1": "Elevate Your Everyday with ",
+      "part2": "AI-driven",
+      "part3": "Solutions!"
+    },
+    "link": "Get started Free"
+  },
+  "OurProducts": {
+    "title": {
+      "single": {
+        "part1": "Products"
+      },
+      "block": {
+        "part1": "Our",
+        "part2": "Prodcuts"
+      }
+    },
+    "sale-booster": {
+      "title": {
+        "part1": "Sales Booster",
+        "part2": "by Wizze AI"
+      },
+      "description": "Our one-of-a-kind extension reimagines writing product descriptions for platforms like eBay, Amazon, and Etsy (and many others), creating captivating descriptions that not only catch the eye, but also right high in search engines thanks to advanced SEO. Whether you're a solo entrepreneur, a hobbyist looking to monetize your passion, or a seasoned seller, this tool will streamline processes and elevate your sales with unparalleled AI efficiency."
+    },
+    "wizze-chat": {
+      "title": {
+        "part1": "Wizze Chat",
+        "part2": "by Wizze AI"
+      },
+      "description": "Next-generation AI chat. This isn't just any chat interface; it's a direct line to Wizze AI, an advanced Artificial Intelligence that to some extent possesses elements of self-awareness and is capable of self-improvement over time. It's your companion in navigating the complexities of digital landscapes, offering insights and assistance that grow more tailored and effective with every interaction."
+    },
+    "cv-builder": {
+      "title": {
+        "part1": "CV Builder",
+        "part2": "by AI"
+      },
+      "description": "Craft Your Resume with Ease! This smart tool quickly generates professional resumes, tailored to your career goals. Ideal for job seekers, it blends AI efficiency with simplicity. Create an impressive resume swiftly and advance your career. Try CV Builder – your fast track to professional success."
+    },
+    "doc-processing": {
+      "title": {
+        "part1": "Doc Processing",
+        "part2": "by Wizze AI"
+      },
+      "description": "This handy tool reads your documents and pulls out a brief summary and the key points. Great for anyone short on time, it makes understanding and reviewing texts quick and simple. Discover the core ideas in your documents effortlessly with Doc Processing - the simple solution for quick document insights!"
+    },
+    "ai-website-builder": {
+      "title": {
+        "part1": "AI Website Builder",
+        "part2": "by Wizze AI"
+      },
+      "description": "Effortlessly create stunning websites with no coding required. Using intelligent templates and simple customization options, this tool makes web design a breeze. Ideal for businesses and individuals, our AI Website Builder transforms your ideas into beautiful, functional websites with ease!"
+    },
+    "ai-presentation-creator": {
+      "title": {
+        "part1": "AI Presentation Creator",
+        "part2": "by Wizze AI"
+      },
+      "description": "Transform your ideas into professional presentations quickly and easily. With automated design suggestions and content optimization, this tool makes slide creation simple. Perfect for students and professionals, our AI Presentation Creator ensures your presentations are always impressive!"
+    },
+    "ai-logo-generator": {
+      "title": {
+        "part1": "AI Logo Generator",
+        "part2": "by Wizze AI"
+      },
+      "description": "Instantly design unique and professional logos that perfectly represent your brand. Choose from a variety of styles and customize them effortlessly. Ideal for startups and businesses, our AI Logo Generator makes creating the perfect logo quick and easy!"
+    }
+  },
+  "ServiceSection": {
+    "title": {
+      "home": {
+        "part1": "Try our",
+        "part2": "complete service pack",
+        "part3": "for free!"
+      },
+      "other": {
+        "part1": "Boost your business to new ",
+        "part2": "heights with our  cutting-edge ",
+        "part3": "AI technology!"
+      }
+    },
+    "link": "Start now"
+  },
+  "AboutUsSection": {
+    "about": {
+      "title": "About us",
+      "description": {
+        "part1": "Every individual knows the weight of a minute - the constant juggle of roles, the ticking clock, the endless list of tasks. At HyperHub, we recognize these challenges and have created a haven for small to mid-sized businesses and personal users.",
+        "part2": "Our mission is straightforward: to dissolve the hurdles of business operations and personal projects with cutting-edge, AI-powered tools, giving back the precious time you deserve. Whether it's drafting a product description, generating content, or managing tasks, we turn hours of work into mere minutes.",
+        "part3": "With HyperHub, you don't just get tools; you gain more moments. Moments to strategize, to innovate, to connect, or simply to breathe. Because we believe that your time is best spent on passion, vision, and the things that truly matter."
+      }
+    },
+    "mission": {
+      "title": {
+        "part1": "Our",
+        "part2": "Mission"
+      }
+    },
+    "life": {
+      "title": "Simplify your life",
+      "description": "We believe that our AI Services can make your everyday work routine simpler."
+    },
+    "tools": {
+      "title": "Useful tools",
+      "description": "We bring big-business tools to individual owners."
+    },
+    "time": {
+      "title": "Free your hours",
+      "description": "Delegate your work to AI. Free your valuable hours for anything you want!"
+    },
+    "grow": {
+      "title": "Grow business",
+      "description": "Simplify tasks, helping your business grow steadily."
+    }
+  },
+  "OurBenefitsSection": {
+    "title": {
+      "part1": "Our",
+      "part2": "Benefits"
+    },
+    "special-for-you": {
+      "title": "Special for you",
+      "description": "Custom tools for unique businesses."
+    },
+    "advanced-ai": {
+      "title": "Advanced AI Tech",
+      "description": "Latest technology ensuring optimal results."
+    },
+    "cost": {
+      "title": "Cost-Effective",
+      "description": "Multiple tools, one affordable price."
+    },
+    "time": {
+      "title": "Time Efficiency",
+      "description": "Reduce hours of work to mere moments."
+    },
+    "support": {
+      "title": "Dedicated Support",
+      "description": "Always here to assist and guide."
+    }
+  },
+  "StartedTodaySection": {
+    "title": {
+      "part1": "Transform your life with our AI",
+      "part2": "tools – get started today!"
+    },
+    "link": "Start now"
+  },
+  "FAQSection": {
+    "title": "FAQ",
+    "description": "Welcome to our FAQ section, where we provide quick answers to your most common questions. Whether you're curious about our services, need assistance with a product, or have inquiries about shipping, we're here to help. Browse through our categorized questions to find the information you need or contact our support team for further assistance.",
+    "questions": {
+      "part1": {
+        "title": "General Questions",
+        "question1": {
+          "title": "What is HyperHub?",
+          "content": "HyperHub is an AI-powered platform that offers a suite of tools to streamline various aspects of online business. From content generation to customer support solutions, HyperHub aims to enhance efficiency and productivity."
+        },
+        "question2": {
+          "title": "How do I get started with HyperHub?",
+          "content": "To get started, visit our website and sign up for an account. Once registered, you can access and explore the available tools and services."
+        },
+        "question3": {
+          "title": "What services does HyperHub currently offer?",
+          "content": "HyperHub currently provides tools for product description generation, presentation creation, and document processing. We're continually developing new features to expand our offerings."
+        }
+      },
+      "part2": {
+        "title": "Services Questions",
+        "question1": {
+          "title": "How does the product description generation tool work?",
+          "content": "Our product description tool utilizes AI algorithms to analyze and generate compelling and unique product descriptions. Users can input relevant details, and the tool produces customized descriptions."
+        },
+        "question2": {
+          "title": "Can I use HyperHub tools for free?",
+          "content": "HyperHub offers a free trial period for users to explore the platform. After the trial, subscription plans are available based on your specific needs."
+        },
+        "question3": {
+          "title": "How is billing handled for HyperHub services?",
+          "content": "Billing is on a subscription basis, with different plans tailored to individual services. Users can select the plan that suits their requirements, and payments are processed securely."
+        },
+        "question4": {
+          "title": "Is there a limit on the number of product descriptions I can generate?",
+          "content": "Yes, each subscription plan comes with a specific limit on the number of product descriptions, presentations, or other services you can generate per month. You can check your plan details for more information."
+        },
+        "question5": {
+          "title": "What happens if I exceed my usage limit?",
+          "content": "If you exceed your usage limit, you'll have the option to upgrade your subscription or wait until the next billing cycle for a reset. Alternatively, you can explore our unlimited plans for specific services."
+        },
+        "question6": {
+          "title": "How can I cancel my subscription?",
+          "content": "Users can cancel their subscription at any time through their account settings. Cancellation will be effective at the end of the current billing period."
+        },
+        "question7": {
+          "title": "Is my data secure with HyperHub?",
+          "content": "Yes, we take data security seriously. HyperHub employs industry-standard security measures to protect user data. You can refer to our Privacy Policy for more details."
+        }
+      }
+    }
+  },
+  "Questions": {
+    "question1": {
+      "title": "What is HyperHub?",
+      "content": "HyperHub is an AI-powered platform that offers a suite of tools to streamline various aspects of online business. From content generation to customer support solutions, HyperHub aims to enhance efficiency and productivity."
+    },
+    "question2": {
+      "title": "How do I get started with HyperHub?",
+      "content": "To get started, visit our website and sign up for an account. Once registered, you can access and explore the available tools and services."
+    },
+    "question3": {
+      "title": "What services does HyperHub currently offer?",
+      "content": "HyperHub currently provides tools for product description generation, presentation creation, and document processing. We're continually developing new features to expand our offerings."
+    }
+  },
+  "Header": {
+    "menu": "Menu",
+    "products": "Products",
+    "prices": "Prices",
+    "faq": "FAQ",
+    "login": "Log in",
+    "try-for-free": "Try for free"
+  },
+  "Footer": {
+    "terms": "Terms of use",
+    "policy": "Policy",
+    "company": "Company",
+    "products": "Products",
+    "prices": "Prices",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "services": "Services",
+    "contact": "Contact us",
+    "sale-booster": "Sales Booster",
+    "wizze-chat": "Wizze Chat",
+    "cv-builder": "CV Builder",
+    "doc-processing": "Doc Processing"
+  },
+  "Slider": {
+    "slide1": {
+      "text": "Gotta say, HyperHub Sales Booster extension is the real deal. I was kinda iffy at first, but it's been a lifesaver for my Amazon store. It's like it knows exactly what to say to make my products more popular. Big win for my sales."
+    },
+    "slide2": {
+      "text1": "Chatting with a fellow Etsy seller and they tipped me off about",
+      "text2": "Thought I'd give it a whirl, and what a difference! It's like someone's taken the hassle of writing descriptions off my goods. Sales are up, and I'm stoked.",
+      "link": "HyperHub.AI"
+    },
+    "slide3": {
+      "text": "I'm not one for leaving reviews, but It's a game-changer. My eBay listings have never looked better. The descriptions are quick, catchy, and just work. Seeing my sales numbers climb has been pretty awesome."
+    },
+    "slide4": {
+      "text": "Who knew a browser extension could be this helpful? Been using HyperHub Sales Booster for a bit now, and it's like my products on Etsy are selling themselves. The descriptions it churns out are spot on. It's like having my personal copywriter!"
+    },
+    "slide5": {
+      "text": "I was initially skeptical about AI tools, but Sales Booster has completely changed my perspective. Implementing it in my online store has been effortless. Its ability to customize descriptions to match my style and audience is impressive. I've definitely noticed an increase in sales. Highly recommended!"
+    }
+  },
+  "PricesSection": {
+    "title": "Prices",
+    "choose-product": "Choose product",
+    "sale-booster": {
+      "title": "Sales Booster",
+      "free": {
+        "title": "Free",
+        "week": {
+          "price": "$0",
+          "time": "7 days",
+          "generates": "30 Generations",
+          "link": "Try now"
+        }
+      },
+      "lite": {
+        "title": "Lite",
+        "month": {
+          "price": "$10",
+          "time": "month",
+          "generates": "100 Generations",
+          "link": "Buy"
+        },
+        "year": {
+          "price": "$96",
+          "time": "year",
+          "generates": "100 Generations",
+          "link": "Buy"
+        }
+      },
+      "pro": {
+        "title": "Pro",
+        "month": {
+          "price": "$30",
+          "time": "month",
+          "generates": "500 Generations",
+          "link": "Buy"
+        },
+        "year": {
+          "price": "$288",
+          "time": "year",
+          "generates": "500 Generations",
+          "link": "Buy"
+        }
+      },
+      "ultimate": {
+        "title": "Ultimate",
+        "month": {
+          "price": "$60",
+          "time": "month",
+          "generates": "1500 Generations",
+          "link": "Buy"
+        },
+        "year": {
+          "price": "$576",
+          "time": "year",
+          "generates": "1500 Generations",
+          "link": "Buy"
+        }
+      },
+      "unlimited": {
+        "title": "Unlimited",
+        "month": {
+          "price": "$120",
+          "time": "month",
+          "generates": "Unlimited generations",
+          "link": "Buy"
+        },
+        "year": {
+          "price": "$1152",
+          "time": "year",
+          "generates": "Unlimited generations",
+          "link": "Buy"
+        }
+      }
+    },
+    "wizze-chat": {
+      "title": "Wizze Chat",
+      "free": {
+        "title": "Free",
+        "week": {
+          "price": "$0",
+          "time": "7 days",
+          "generates": "10 Requests",
+          "link": "Try now"
+        }
+      },
+      "lite": {
+        "title": "Lite",
+        "month": {
+          "price": "$10",
+          "time": "month",
+          "generates": "10 Requests per day",
+          "link": "Buy"
+        },
+        "year": {
+          "price": "$96",
+          "time": "year",
+          "generates": "100 Requests per day",
+          "link": "Buy"
+        }
+      },
+      "standard": {
+        "title": "Standard",
+        "month": {
+          "price": "$20",
+          "time": "month",
+          "generates": "30 Requests per day",
+          "link": "Buy"
+        },
+        "year": {
+          "price": "$192",
+          "time": "year",
+          "generates": "100 Requests per day",
+          "link": "Buy"
+        }
+      },
+      "pro": {
+        "title": "Pro",
+        "month": {
+          "price": "$30",
+          "time": "month",
+          "generates": "60 Requests per day",
+          "link": "Buy"
+        },
+        "year": {
+          "price": "$288",
+          "time": "year",
+          "generates": "500 Requests per day",
+          "link": "Buy"
+        }
+      },
+      "elite": {
+        "title": "Elite",
+        "month": {
+          "price": "$40",
+          "time": "month",
+          "generates": "100 Requests per day",
+          "link": "Buy"
+        },
+        "year": {
+          "price": "$384",
+          "time": "year",
+          "generates": "500 Requests per day",
+          "link": "Buy"
+        }
+      },
+      "ultimate": {
+        "title": "Ultimate",
+        "month": {
+          "price": "$100",
+          "time": "month",
+          "generates": "300 Requests per day",
+          "link": "Buy"
+        },
+        "year": {
+          "price": "$960",
+          "time": "year",
+          "generates": "1500 Requests  per day",
+          "link": "Buy"
+        }
+      }
+    },
+    "cv-builder": {
+      "title": "CV Builder",
+      "lite": {
+        "title": "Lite",
+        "week": {
+          "price": "$0",
+          "time": "7 day",
+          "generates": "100 Generates",
+          "link": "Try now"
+        }
+      },
+      "pro": {
+        "title": "Pro",
+        "month": {
+          "price": "$60",
+          "time": "month",
+          "generates": "100 Generates",
+          "link": "Buy"
+        },
+        "year": {
+          "price": "$600",
+          "time": "year",
+          "generates": "1500 Generates",
+          "link": "Buy"
+        }
+      },
+      "unlimited": {
+        "title": "Ultimate",
+        "month": {
+          "price": "$120",
+          "time": "month",
+          "generates": "Unlimited generates",
+          "link": "Buy"
+        },
+        "year": {
+          "price": "$800",
+          "time": "year",
+          "generates": "Unlimited generates",
+          "link": "Buy"
+        }
+      }
+    },
+    "monthly": "Monthly",
+    "yearly": "Yearly (-20%)",
+    "pricesWarning": {
+      "text": "One generation is one generated text optimized for Google and internal search of your platform (Amazon, Ebay, Etsy, Shopee)",
+      "wizzeText": "Each request corresponds to one chat interaction processed by Wizze AI, delivering the information you need promptly and effectively."
+    },
+    "pricesInfo": {
+      "accept": "We accept:"
+    }
+  },
+  "TryForFreeSection": {
+    "title": "Try for free",
+    "description": {
+      "part1": "You can get free access to our Apps ",
+      "part2": "by free registration"
+    },
+    "email-placeholder": "Your e-mail",
+    "email-invalid": "Please enter a valid email",
+    "email-taken": "Email is already taken",
+    "email-submitted": "Email submitted:",
+    "email-submit-error": "Error submitting email:",
+    "submitting": "Submitting...",
+    "continue": "Continue",
+    "have-account": "Already have account?",
+    "login": "Log in",
+    "install-description": {
+      "part1": "Otherwise, you can install",
+      "part2": "Sales Booster free now"
+    },
+    "install-chrome-extension": "Install Chrome Extension",
+    "checkEmailTitle": "Information",
+    "checkEmailText": "Thank you! You will receive an invitation email shortly",
+    "checkEmailAction": "Ok"
+  },
+  "SaleBoosterMainSection": {
+    "description": "Your personal creative assistant in the world of online commerce",
+    "link": "Install for Free",
+    "available-in": "Available in",
+    "works-with": "Works with"
+  },
+  "HowItWorks": {
+    "title": {
+      "part1": "How it",
+      "part2": "Works"
+    },
+    "step1": {
+      "name": "step 1",
+      "title": "Install Plugin",
+      "description": "Press instal plagin in your browser"
+    },
+    "step2": {
+      "name": "step 2",
+      "title1": "Unique Description",
+      "title2": "Sign Up",
+      "description1": "Generate Unique Description",
+      "description2": "Register in our servise or sign in"
+    },
+    "step3": {
+      "name": "step 3",
+      "title": "Get Traffic Boost & Sales",
+      "description": "Starting work and boost traffic"
+    }
+  },
+  "AiSale": {
+    "title": {
+      "part1": "Elevate your business with our",
+      "part2": "AI-driven",
+      "part3": "solutions!"
+    },
+    "description": "We believe that the implementation of data storage (synergistic combination) is vital for development, so we are constantly working on improvement and at the same time, we are open to win-win arrangements."
+  },
+  "SimpleUse": {
+    "title": {
+      "part1": "Very",
+      "part2": "simple ",
+      "part3": "use"
+    },
+    "link": "Sales Boost!"
+  },
+  "Benefits": {
+    "title": {
+      "part1": "Sales Booster ",
+      "part2": "Advantages"
+    },
+    "items": {
+      "item1": {
+        "title": {
+          "part1": "Built",
+          "part2": "in Product"
+        },
+        "description": "The plugin is embedded in the page"
+      },
+      "item2": {
+        "title": {
+          "part1": "Increasing Google",
+          "part2": "Search position"
+        },
+        "description": "18% traffic generated by Google"
+      },
+      "item3": {
+        "title": {
+          "part1": "Works with Amazon,",
+          "part2": "Etsy, Ebay and Shopee"
+        },
+        "description": "Сooperation with popular services"
+      },
+      "item4": {
+        "title": {
+          "part1": "Passed",
+          "part2": "AI Detector"
+        },
+        "description": "18% traffic generated by Google"
+      },
+      "item5": {
+        "title": {
+          "part1": "For search engine",
+          "part2": "& internal search"
+        },
+        "description": "Unique product description optimization"
+      },
+      "item6": {
+        "title": {
+          "part1": "Background",
+          "part2": "work"
+        },
+        "description": "Drink coffee while the Sales booster is working"
+      }
+    },
+    "items-footer": {
+      "item1": {
+        "title": "System requirements:",
+        "description": {
+          "part1": "Any Web Browser"
+        }
+      },
+      "item2": {
+        "title": "Rating:",
+        "description": {
+          "part1": "4.5/",
+          "part2": "5"
+        }
+      },
+      "item3": {
+        "title": "Pricing:",
+        "description": {
+          "part1": "Free"
+        }
+      },
+      "item4": {
+        "title": "Latest Version:",
+        "description": {
+          "part1": "2.1, 10 January, 2024"
+        }
+      }
+    }
+  },
+  "ForCompany": {
+    "title1": {
+      "part1": "Also available for other",
+      "part2": "e-commerce platforms"
+    },
+    "title2": {
+      "part1": "Sales Booster",
+      "part2": "for",
+      "part3": "Amazon, Etsy, Ebay, Shopee"
+    }
+  },
+  "Reviews": {
+    "title": "Reviews",
+    "show-more": "Show more",
+    "hide-reviews": "Hide reviews",
+    "items": {
+      "item1": {
+        "title": "Alex",
+        "description": "VP of Sales",
+        "content": "It eliminates the grunt work, transforming the way we prospect. It's a relief to know that we have a reliable, quick source for potential leads."
+      },
+      "item2": {
+        "title": "Maria Thompson",
+        "description": "Real Estate Broker",
+        "content": "This item is part of a JSTOR Collection"
+      },
+      "item3": {
+        "title": "Earl Rogers",
+        "description": "Graphic Designer",
+        "content": "Since 1911, NCTE has provided a forum for the profession, an array of opportunities for teachers to continue their professional growth throughout their careers, and a framework for cooperation to deal with issues that affect the teaching of English. For more information, please visit www.ncte.org."
+      },
+      "item4": {
+        "title": "Nicholas Perez",
+        "description": "Project Manager",
+        "content": "I think fish are the most interesting creatures on the planet. They are absolutely fascinating. I love their different shapes, colours, social behaviour, everything. I can watch tropical fish in my aquarium for hours. Even the tiny little fish are so beautiful. When I go to the city aquarium, I can spend the whole morning or afternoon looking at the fish. I don’t have a favourite fish. I must confess that after watching the movie ‘Finding Nemo’ I do now like clownfish. As well as looking at fish, I also love eating them. Tuna is my favourite, especially raw tuna. When I visit Japan, the first thing I do is go to a sushi restaurant. Raw fish is so much tastier than cooked fish. And probably a lot healthier."
+      },
+      "item5": {
+        "title": "Francis Edwards",
+        "description": "Content Strategist",
+        "content": "The National Council of Teachers of English (NCTE), a not-for-profit professional association of educators, is dedicated to improving the teaching and learning of English and the language arts at all levels of education."
+      },
+      "item6": {
+        "title": "Vanessa Ortiz",
+        "description": "Database Administrator",
+        "content": "College English is the professional journal for the college scholar-teacher. CE publishes articles about literature, rhetoric-composition, critical theory, creative writing theory and pedagogy, linguistics, literacy, reading theory, pedagogy, and professional issues related to the teaching of English."
+      },
+      "item7": {
+        "title": "Thomas Phillips",
+        "description": "Financial Analyst",
+        "content": "Contributions may work across traditional field boundaries; authors represent the full range of institutional types."
+      },
+      "item8": {
+        "title": "Patricia Martinez",
+        "description": "Civil Engineer",
+        "content": "This item is part of a JSTOR Collection"
+      },
+      "item9": {
+        "title": "Emma Thompson",
+        "description": "Marketing Consultant",
+        "content": "Using Sales Booster has been revolutionary for my clients' businesses. As a marketing consultant, I'm always on the lookout for tools that can drive tangible results. Sales Booster's AI-powered insights have allowed me to tailor my marketing strategies with precision, resulting in higher conversion rates and increased ROI for my clients. The platform's intuitive interface makes it a breeze to navigate, and the real-time data updates ensure that I'm always making informed decisions. Sales Booster has become an indispensable tool in my arsenal, and I highly recommend it to anyone looking to supercharge their sales and marketing efforts"
+      },
+      "item10": {
+        "title": "Samantha Lee",
+        "description": "Freelance Marketer",
+        "content": "Sales Booster has been instrumental in optimizing my clients' online sales. Its comprehensive insights and easy-to-implement recommendations have led to tangible results. I highly recommend it to fellow marketers looking to drive results for their clients."
+      },
+      "item11": {
+        "title": "Sarah",
+        "description": "Amazon Seller",
+        "content": "I'm amazed by the results I've seen with Sales Booster! It's helped me identify areas for improvement in my product listings and provided actionable insights to help me make necessary changes. The interface is intuitive, and the support team is responsive and helpful. I highly recommend Sales Booster to anyone serious about growing their online business."
+      },
+      "item12": {
+        "title": "Michael Wilson",
+        "description": "Freelance Marketer",
+        "content": "Sales Booster has been instrumental in optimizing my clients' online sales. Its comprehensive insights and easy-to-implement recommendations have led to tangible results. I highly recommend it to fellow marketers looking to drive results for their clients."
+      },
+      "item13": {
+        "title": "John Smith",
+        "description": "Marketing Manager",
+        "content": "Using Sales Booster has been a game-changer for our marketing strategies. The insights provided by the tool have allowed us to identify key trends and tailor our campaigns accordingly. The ability to track performance metrics in real-time has been invaluable in optimizing our ad spend. Overall, Sales Booster has significantly improved our ROI and streamlined our marketing efforts."
+      },
+      "item14": {
+        "title": "Emily",
+        "description": "Small Business Owner",
+        "content": "As a small business owner, I've always struggled to compete with larger competitors in the online space. However, since implementing Sales Booster, I've noticed a substantial increase in website traffic and conversions. The platform's intuitive interface makes it easy to identify areas for improvement and implement changes. I highly recommend Sales Booster to any small business looking to enhance their online presence"
+      },
+      "item15": {
+        "title": "Michael Brown",
+        "description": "E-commerce Specialist",
+        "content": "Sales Booster has become an indispensable tool in our e-commerce arsenal. The detailed analytics provided by the platform have allowed us to fine-tune our product listings and improve search visibility. Additionally, the automated optimization features have saved us countless hours of manual work. Overall, Sales Booster has helped us increase our sales and stay ahead of the competition"
+      },
+      "item16": {
+        "title": "Rachel Lee",
+        "description": "Shopee Seller",
+        "content": "Sales Booster has revolutionized the way I manage my Shopee store. As a seller on Shopee, I'm constantly looking for ways to improve my product visibility and sales. Sales Booster's comprehensive analytics provide valuable insights into customer behavior and market trends, allowing me to optimize my listings for maximum exposure. The platform's user-friendly interface makes it easy to navigate and implement changes, saving me time and effort. Thanks to Sales Booster, my sales on Shopee have seen a significant boost, and I couldn't be happier with the results"
+      }
+    }
+  },
+  "Amazon": {
+    "title": "For Amazon"
+  },
+  "Ebay": {
+    "title": "For Ebay"
+  },
+  "Etsy": {
+    "title": "For Etsy"
+  },
+  "Shopee": {
+    "title": "For Shopee"
+  },
+  "ShareArticle": {
+    "title": "Share article:"
+  },
+  "NotFound": {
+    "header": "Oops!",
+    "title": "Something went wrong",
+    "first_paragraph": "It looks like you've reached a page that doesn't exist or has been removed. Please return to the Homepage to explore more or try revisiting the page you were looking for.",
+    "second_paragraph": "If you believe the page should exist, double-check the URL or try refreshing the page.",
+    "button": "Homepage"
+  },
+  "Blog": {
+    "title": "Blog",
+    "mainHeader": "Who needs the Telegram Premium subscription and why",
+    "header": "What is Telegram Premium",
+    "first_paragraph": {
+      "part1": "Telegram Premium is a paid version of the Telegram messenger, accessed by subscription. For using the pro version, each fee is charged.",
+      "part2": "According to the developers, a paid subscription has been launched to support the development of the messenger. Thanks to the profit, it will be possible to add additional functions that users have long requested. But at the same time, access to the basic version will remain free.",
+      "part3": "In exchange for paying for Telegram Premium, users get advanced opportunities when using a messenger and some cool chips that distinguish premium subscribers."
+    },
+    "second_paragraph": {
+      "part1": "On an ongoing basis, the organization uses original pleasant means of win-win arrangements, business and data storage. Thanks to reliable and innovative products and services, talented employees and a responsible approach to accumulation and innovation, as well ",
+      "link1": "as cooperation with customers",
+      "part2": "and foreign companies, the company opens new computer perspectives to the world. A wide selection of innovations is consistently provided: loans for small and ",
+      "link2": "medium-sized businesses",
+      "part3": ", telecommunications and indoor and garden plants for stylish individuals and pets. We are convinced that the implementation of global citizenship (increasing the technical base) is critical for development, so we are ",
+      "link3": "constantly working on improvement",
+      "part4": "and, at the same time, open to discoveries. One of the leading global organizations provides a wide range of services, including cable TV, jewelry and watch repair and legal protection of your rights. Our goal is simple: to provide you with seamless integration, food and win-win arrangements. Systematic improvement, the openness of a friendly team, the creation of optimal brands and modern prices have provided the company with recognition and a leading role in the Ukrainian market."
+    },
+    "boost": {
+      "part1": "Boost your business",
+      "part2": "to new heights",
+      "part3": " with our cutting-edge AI technology!"
+    },
+    "list": {
+      "header": "Options for information that can be presented in the form of lists, that is, adding a bulletin:",
+      "item1": "Listing of goods or services.",
+      "item2": "Description of the characteristics or benefits of the product.",
+      "item3": "Review facts about a brand or company.",
+      "item4": "Listing goals, conclusions and other important points in the text.",
+      "item5": "Adding reviews."
+    },
+    "transform": "Transform your business with our AI tools – get started today!",
+    "footer": "On an ongoing basis, the organization uses original pleasant means of win-win arrangements, business and data storage. Thanks to reliable and innovative products and services, talented employees and a responsible approach to accumulation and innovation, as well as cooperation with customers and foreign companies, the company opens new computer perspectives to the world.",
+    "likeSection": {
+      "header": {
+        "part1": "You may ",
+        "part2": "Also like"
+      },
+      "blogs": {
+        "blog1": {
+          "header": "Who needs the Telegram Premium subscription",
+          "text": "And some alternative solutions"
+        },
+        "blog2": {
+          "header": "11 services for creating vishlists",
+          "text": "And some alternative solutions"
+        },
+        "blog3": {
+          "header": "New Gmail requirements for mass mailing. What rules to follow"
+        },
+        "blog4": {
+          "header": "How to compile SMS mailing text",
+          "text": "And some alternative solutions"
+        }
+      }
+    }
+  },
+  "Contact": {
+    "header": {
+      "text": "Contact ",
+      "bold": "Us",
+      "description": "Got a licensing, billing or technical issue? Want to send feedback about a beta feature? Need details about our Business plan? Let us know."
+    },
+    "form": {
+      "header": "Message",
+      "email": {
+        "label": "Your email address",
+        "placeholder": "Your email"
+      },
+      "select": {
+        "label": "Subject",
+        "placeholder": "Subject",
+        "options": {
+          "item1": "Subject",
+          "item2": "General Inquiries",
+          "item3": "Product Inquiries",
+          "item4": "Technical Support",
+          "item5": "Account Assistance",
+          "item6": "Billing and Payments",
+          "item7": "Feedback and Suggestions",
+          "item8": "Other questions"
+        }
+      },
+      "textarea": {
+        "label": "Full description",
+        "placeholder": "Description"
+      },
+      "policy": {
+        "text": "I've read and agree to ",
+        "link_1": "Terms of use",
+        "and": " and ",
+        "link_2": "Policy",
+        "button": "Send"
+      },
+      "snackbar": "Thank you for your enquiry, your request has been sent!"
+    },
+    "contacts": {
+      "header": "Contacts",
+      "email": {
+        "header": "E-mail",
+        "text": "hyperhub@gmail.com"
+      },
+      "phone": {
+        "header": "Phone",
+        "text": "+1 985 584 25 66"
+      },
+      "address": {
+        "header": "Address",
+        "text": "2261 Market Street #4010, San Francisco, CA 94114, USA"
+      },
+      "social": "Social"
+    }
+  },
+  "try-for-free-btn": {
+    "button": "Try for FREE"
+  },
+  "metadata": {
+    "try-for-free": {
+      "title": "Try Sales Booster for Free | Boost Your Sales with HyperHub",
+      "description": "Take your sales to the next level with Sales Booster from HyperHub. Sign up for a free trial today and experience the power of AI-driven solutions to enhance your e-commerce success."
+    },
+    "prices": {
+      "title": "Pricing Plans | HyperHub",
+      "description": "Explore our flexible pricing plans tailored to meet your business needs. Find the perfect subscription plan for your budget and requirements at HyperHub."
+    },
+    "products": {
+      "title": "Our Products | HyperHub",
+      "description": "Discover a range of cutting-edge AI-driven products designed to revolutionize your business operations and drive growth. Explore our innovative solutions at HyperHub."
+    },
+    "sales-booster": {
+      "title": "Sales Booster | AI-Powered Sales Optimization | HyperHub",
+      "description": "Boost your e-commerce sales with Sales Booster from HyperHub. Our AI-driven solution optimizes your product listings, increases visibility, and drives conversions."
+    },
+    "amazon": {
+      "title": "Amazon Sales Optimization | Sales Booster by HyperHub",
+      "description": "Enhance your Amazon sales performance with Sales Booster by HyperHub. Our AI-powered solution optimizes product listings, improves visibility, and boosts conversions on the Amazon platform."
+    },
+    "etsy": {
+      "title": "Etsy Sales Optimization | Sales Booster by HyperHub",
+      "description": "Maximize your Etsy sales potential with Sales Booster by HyperHub. Our AI-driven solution optimizes product listings, enhances visibility, and increases conversions on the Etsy platform."
+    },
+    "shopee": {
+      "title": "Shopee Sales Optimization | Sales Booster by HyperHub",
+      "description": "Elevate your Shopee sales with Sales Booster by HyperHub. Our AI-powered solution optimizes product listings, enhances visibility, and drives conversions on the Shopee platform."
+    },
+    "ebay": {
+      "title": "eBay Sales Optimization | Sales Booster by HyperHub",
+      "description": "Improve your eBay sales performance with Sales Booster by HyperHub. Our AI-driven solution optimizes product listings, increases visibility, and drives conversions on the eBay platform."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions | HyperHub",
+      "description": "Find answers to commonly asked questions about HyperHub products and services. Explore our FAQ section to get the information you need."
+    },
+    "contact-us": {
+      "title": "Contact Us | HyperHub",
+      "description": "Get in touch with the HyperHub team. Whether you have questions, feedback, or partnership inquiries, we're here to help. Reach out to us today!"
+    },
+    "blogs": {
+      "title": "HyperHub Blog | Latest Insights and Updates",
+      "description": "Stay informed with the latest insights, updates, and industry news from HyperHub. Explore our blog for valuable content on AI technology, business tips, and more."
+    },
+    "main": {
+      "title": "HyperHub - Your AI-Powered Business Hub",
+      "description": "Welcome to HyperHub, your all-in-one AI business solutions hub. Harness the power of AI to supercharge your online business. Explore AI-generated content, chatbots, and more."
+    }
+  }
+}

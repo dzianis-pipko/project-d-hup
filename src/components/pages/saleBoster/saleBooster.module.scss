@@ -1,0 +1,9 @@
+.ourProductsContainer {
+  padding-top: 103px;
+  padding-bottom: 112.71px;
+
+  @media (max-width: 990px) {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+}

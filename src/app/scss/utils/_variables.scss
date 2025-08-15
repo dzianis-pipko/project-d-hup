@@ -1,0 +1,57 @@
+/* Media queries */
+$grid-breakpoints: (
+  xs: 0,
+  sm: 374px,
+  sm-large: 576px,
+  md: 768px,
+  lg: 1005px,
+  xl: 1230px,
+  xxl: 1440px,
+);
+
+/* Fonts */
+$velaSans:
+  VelaSans,
+  -apple-system,
+  system-ui,
+  sans-serif;
+
+/* Colors */
+$c_background: #f5f6f7;
+$c_black: #110a14;
+$c_blackSecond: #171111;
+$c_text: #000;
+$c_white: #ffffff;
+$c_blue: #3466ea;
+$c_blueHover: rgb(0, 65, 238);
+$c_green: #9de985;
+$c_greenDark: #63be47;
+$c_greenHover: rgba(99, 190, 71, 0.16);
+$c_greenDarkLight: rgba(99, 190, 71, 0.08);
+$c_yellow: #ffc661;
+$c_yellowDark: #e9a325;
+$c_yellowHover: rgba(233, 163, 37, 0.16);
+$c_yellowLight: rgba(233, 163, 37, 0.08);
+$c_pinkDark: #cf5a99;
+$c_pinkHover: rgba(207, 90, 153, 0.16);
+$c_pinkLight: rgba(207, 90, 153, 0.08);
+$c_border: rgba(200, 201, 202, 1);
+$c_textColorLink: #100a13;
+$c_backgroundDisable: #f5f6f7;
+$c_decor: #edecec;
+$c_decorLight: #ebebeb;
+$c_span: #979797;
+
+/*Font Sizes*/
+$size-60: 60px;
+$size-40: 40px;
+$size-24: 24px;
+$size-20: 20px;
+$size-18: 18px;
+$size-14: 14px;
+
+/*Font Weight*/
+$weight-400: 400;
+$weight-500: 500;
+$weight-600: 600;
+$weight-700: 700;

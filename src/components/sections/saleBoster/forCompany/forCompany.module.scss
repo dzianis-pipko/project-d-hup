@@ -1,0 +1,143 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.forCompany {
+  width: 100%;
+  margin-bottom: 144px;
+  h2 {
+    color: $c_black;
+
+    text-align: center;
+    font-family: $velaSans;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 59px; /* 122.917% */
+    margin-bottom: 48px;
+
+    @media (max-width: 900px) {
+      margin: 0 auto;
+      width: 311px;
+      text-align: left;
+    }
+
+    @media (max-width: 661px) {
+      font-size: 32px;
+      line-height: 44px;
+      margin-bottom: 24px;
+    }
+
+    span {
+      font-weight: 700;
+    }
+
+    @media (max-width: 990px) and (min-width: 661px) {
+      font-size: 32px;
+      line-height: 44px; /* 137.5% */
+      margin-bottom: 48px;
+    }
+  }
+
+  &Container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    &ItemContainer {
+      width: 200px;
+      height: 68px;
+      border-radius: 16px;
+
+      @media (max-width: 900px) {
+        width: 311px;
+        background-size: 100% 100%;
+      }
+    }
+
+    &Item {
+      border: 1px solid lightgray;
+      width: inherit;
+      height: inherit;
+      display: inline-block;
+      border-radius: 16px;
+      padding-left: 20px;
+      padding-right: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: all 0.2s ease-in-out;
+
+      &:hover {
+        transition: all 0.2s ease-in-out;
+        box-shadow:
+          0px 0px 0px 1px rgba(0, 0, 0, 0.1) inset,
+          0px 8px 24px rgba(0, 0, 0, 0.25);
+      }
+
+      &Icon {
+        height: 36px;
+      }
+
+      &Arrow {
+        width: 32px;
+        height: 32px;
+        padding: 4px;
+        background-color: $c_white;
+        border-radius: 50px;
+        transform: rotate(-45deg);
+      }
+
+      @media (max-width: 990px) {
+        width: 100%;
+      }
+    }
+
+    &ItemFirst {
+      background-color: rgba(255, 153, 27, 0.05);
+      &:hover {
+        background-color: rgba(255, 153, 27, 0.1);
+      }
+    }
+    &ItemSecond {
+      background-color: rgba(52, 102, 234, 0.05);
+      &:hover {
+        background-color: rgba(52, 102, 234, 0.1);
+      }
+    }
+    &ItemThird {
+      background-color: rgba(244, 88, 0, 0.05);
+      &:hover {
+        background-color: rgba(244, 88, 0, 0.1);
+      }
+    }
+    &ItemFourth {
+      background-color: rgba(236, 76, 52, 0.05);
+      &:hover {
+        background-color: rgba(236, 76, 52, 0.1);
+      }
+    }
+
+    @media (max-width: 990px) {
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+  }
+
+  @media (max-width: 990px) {
+    margin-bottom: 54px;
+  }
+
+  &Footer {
+    margin-top: 32px;
+    text-align: center;
+
+    @media (max-width: 900px) {
+      margin-top: 24px;
+    }
+
+    @media (max-width: 350px) {
+      margin-left: -20px;
+    }
+  }
+}

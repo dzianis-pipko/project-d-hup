@@ -1,0 +1,67 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.form {
+  max-width: 500px;
+  padding-top: 64px;
+
+  @media (max-width: 990px) {
+    min-width: 100%;
+  }
+
+  @media (max-width: 660px) {
+    width: 100%;
+  }
+
+  &Element:not(:first-of-type) {
+    margin-top: 2rem;
+
+    @supports (-webkit-touch-callout: none) and (not (translate: none)) {
+      & {
+        margin-top: 2rem;
+      }
+    }
+  }
+
+  form {
+    margin-top: 32px;
+    margin-bottom: 24px;
+
+    & > div:not(:last-of-type) > div {
+      margin-top: 1rem;
+      @supports (-webkit-touch-callout: none) and (not (translate: none)) {
+        & {
+          margin-top: 1rem;
+        }
+      }
+    }
+  }
+
+  .policy {
+    display: flex;
+    display: -webkit-flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 24px;
+    margin-bottom: 24px;
+
+    & > label {
+      margin-left: 16px;
+    }
+  }
+
+  button {
+    width: 150px;
+
+    @media (max-width: 990px) {
+      width: 100%;
+    }
+  }
+}
+
+.snackbar {
+  .snackbarAlert {
+    font-size: 16px;
+    font-family: $velaSans;
+  }
+}

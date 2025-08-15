@@ -1,0 +1,46 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.startedTodaySection {
+  margin-bottom: 114px;
+
+  @media (max-width: 650px) {
+    margin-bottom: 64px;
+  }
+}
+
+.startedTodaySectionMargin {
+  margin-bottom: 144px;
+  @media (max-width: 650px) {
+    margin-bottom: 64px;
+  }
+}
+
+.startedTodaySectionWrap {
+  .title {
+    font-size: 64px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0px;
+    text-align: center;
+    line-height: 72px;
+    margin-bottom: 48px;
+
+    @media (max-width: 650px) {
+      margin-bottom: 24px;
+      font-size: 33px;
+      line-height: 40px;
+    }
+  }
+
+  a {
+    margin: 0 auto;
+  }
+}
+
+.shortButton {
+  a {
+    width: 172px;
+    height: 56px;
+  }
+}

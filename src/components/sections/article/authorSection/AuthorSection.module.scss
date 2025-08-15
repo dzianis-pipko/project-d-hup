@@ -1,0 +1,69 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.authorWarning {
+  max-width: 868px;
+  margin: 0 auto;
+  height: 96px;
+  padding-left: 32px;
+  padding-right: 40px;
+  margin-top: 48px;
+  border-radius: 32px;
+  background: $c_white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 80px;
+
+  & > div:first-of-type {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    & > img {
+      margin-right: 24px;
+    }
+
+    img {
+      height: 48px;
+      width: 48px;
+    }
+
+    span {
+      p {
+        &:first-of-type {
+          font-size: 20px;
+          line-height: 20px;
+          font-weight: 500;
+          margin-bottom: 4px;
+        }
+
+        &:nth-of-type(2) {
+          font-size: 14px;
+          line-height: 14px;
+          font-weight: 500;
+          color: lightgray;
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+
+  &Icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  @media (max-width: 670px) {
+    padding: 20px 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    margin-bottom: 40px;
+
+    & > div:first-of-type {
+      margin-bottom: 32px;
+    }
+  }
+}

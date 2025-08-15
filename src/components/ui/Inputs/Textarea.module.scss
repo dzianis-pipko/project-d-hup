@@ -1,0 +1,52 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.textarea {
+  textarea {
+    padding: 17px 16px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    border-radius: 16px;
+    border: 1px solid rgba(52, 102, 234, 0.16);
+    background: #eff1f6;
+    width: 100%;
+    min-height: 265px;
+    resize: none;
+    line-height: normal;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+
+    @media (max-width: 990px) {
+      min-height: 150px;
+    }
+  }
+
+  textarea {
+    &::placeholder {
+      color: #8592b5;
+
+      font-family: $velaSans;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+    }
+  }
+
+  textarea {
+    &:focus {
+      border-color: $c_blue;
+    }
+
+    &.success {
+      border-color: $c_green;
+    }
+
+    &.invalid {
+      border-color: red;
+    }
+  }
+}

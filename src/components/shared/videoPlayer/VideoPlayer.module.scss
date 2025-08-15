@@ -1,0 +1,63 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.videoWrap {
+  border-radius: 35px;
+  box-shadow:
+    0px 1px 27px rgba(0, 0, 0, 0.034996) inset,
+    0px 12px 36px rgba(0, 0, 0, 0.077348);
+  opacity: 1;
+  background-color: $c_black;
+  width: 579px;
+  height: 376px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+
+  @media (max-width: 1280px) {
+    margin: 0 auto;
+  }
+
+  @media (max-width: 650px) {
+    width: 100%;
+    height: 300px;
+  }
+
+  @media (max-width: 440px) {
+    width: 100%;
+    height: 212px;
+  }
+
+  // video::-webkit-media-controls-enclosure {
+  //   display: none !important;
+  // }
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+
+  @media (max-width: 767px) {
+    /* Скрыть встроенную иконку play на мобильных устройствах */
+    &::-webkit-media-controls-start-playback-button {
+      display: none !important;
+    }
+  }
+}
+
+.play {
+  display: block;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  position: absolute;
+  bottom: 0;
+  top: 47%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.playDisable {
+  display: none;
+}

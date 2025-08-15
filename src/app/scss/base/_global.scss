@@ -1,0 +1,86 @@
+@import "../utils/variables";
+@import "../utils/mixins";
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: $c_background !important;
+
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 24px;
+  font-family: $velaSans;
+  min-width: 320px;
+  color: $c_black;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: $c_black;
+  }
+
+  &.no-scroll {
+    overflow: hidden;
+  }
+}
+
+.main {
+  flex: 1 1 auto;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  overflow-x: hidden;
+}
+
+.subtitle {
+  color: $c_white;
+  font-family: $velaSans;
+  font-size: 96px;
+  font-weight: 400;
+  line-height: 96px;
+
+  @include media-down(md) {
+    font-size: 48px;
+    font-weight: 400;
+    letter-spacing: 0px;
+    line-height: 48px;
+  }
+
+  &--wide {
+    @include media-down(md) {
+      font-size: 80px;
+      font-weight: 400;
+      line-height: 69px;
+      text-align: center;
+    }
+  }
+}
+
+.swiper-slide {
+  opacity: 0.5;
+}
+
+.swiper-slide-active {
+  opacity: 1;
+}
+
+.swiper-scrollbar {
+  display: none;
+}
+
+.page-wrapper {
+  overflow: hidden;
+}

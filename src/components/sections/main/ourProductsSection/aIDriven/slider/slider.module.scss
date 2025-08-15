@@ -1,0 +1,164 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+// .sliderWrap {
+//   display: flex;
+//   flex-direction: column;
+//   align-items: flex-end;
+
+//   .dotsWrap {
+//     display: flex;
+//     margin-bottom: 32px;
+//     @media (max-width: 650px) {
+//       margin-bottom: 24px;
+//     }
+//     .dot {
+//       width: 8px;
+//       height: 8px;
+//       border-radius: 50px;
+//       background-color: $c_black;
+//       opacity: 0.5;
+//       margin-right: 8px;
+
+//       &:last-child {
+//         margin-right: 0px;
+//       }
+//     }
+//     .dotActive {
+//       width: 8px;
+//       height: 8px;
+//       border-radius: 50px;
+//       background-color: $c_black;
+//       opacity: 1;
+//       margin-right: 8px;
+//     }
+//   }
+// }
+
+.mySwiper {
+  padding-top: 40px;
+
+  @media (max-width: 1100px) {
+    padding-top: 0px;
+    padding-bottom: 40px;
+  }
+}
+
+.sliderWrap {
+  width: 579px;
+  // min-height: 184px;
+  display: flex;
+  align-items: flex-end;
+
+  @media (max-width: 1100px) {
+    align-items: flex-start;
+  }
+  @media (max-width: 650px) {
+    // width: 311px;
+    width: 100%;
+    height: auto;
+    padding-bottom: 24px;
+  }
+  .slide {
+    border-radius: 16px;
+    opacity: 1;
+    background-color: $c_background;
+    padding-left: 32px;
+    padding-top: 27px;
+    padding-right: 40px;
+    padding-bottom: 24px;
+    width: 579px;
+    // min-height: 136px;
+    display: flex;
+    justify-content: space-between;
+
+    @media (max-width: 650px) {
+      // width: 311px;
+      width: 100%;
+      height: auto;
+    }
+    .left {
+      .image {
+        border-radius: 8px;
+        box-shadow: 0px 0px 0px 1px rgba(134, 134, 134, 0.14932) inset;
+        opacity: 1;
+        // background-size: 100%;
+        background-color: $c_black;
+        width: 72px;
+        height: 72px;
+        margin-right: 40px;
+        margin-top: 5px;
+
+        @media (max-width: 650px) {
+          width: 48px;
+          height: 48px;
+          margin-right: 24px;
+        }
+      }
+    }
+    .right {
+      .desc {
+        font-size: 14px;
+        font-weight: 500;
+        font-style: normal;
+        letter-spacing: 0px;
+        text-align: left;
+        line-height: 24px;
+        margin-bottom: 15px;
+        @media (max-width: 650px) {
+          font-size: 14px;
+          margin-bottom: 16px;
+        }
+
+        a {
+          text-decoration: none;
+          color: $c_blue;
+          transition: all 0.2s ease-in-out;
+
+          &:hover {
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+            color: $c_blue;
+          }
+        }
+      }
+      .descMargin {
+        margin-bottom: 0;
+      }
+      .company {
+        font-size: 16px;
+        font-weight: 700;
+        font-style: normal;
+        letter-spacing: 0px;
+        text-align: left;
+      }
+    }
+  }
+}
+
+// .mySwiper {
+//   position: relative;
+//   .swiper-pagination {
+//     position: absolute;
+//     top: 0px; // Регулируйте в зависимости от вашего макета
+//     right: 0px; // Регулируйте в зависимости от вашего макета
+//     display: flex;
+//     justify-content: flex-end;
+//     width: 100%;
+//     z-index: 999;
+
+//     .swiper-pagination-bullet {
+//       background-color: #fff; // Цвет неактивной точки пагинации
+//       width: 8px;
+//       height: 8px;
+//       margin: 0 8px;
+//       opacity: 0.7; // Прозрачность неактивной точки пагинации
+//       cursor: pointer;
+//     }
+
+//     .swiper-pagination-bullet-active {
+//       background-color: #ff0000; // Цвет активной точки пагинации
+//       opacity: 1; // Прозрачность активной точки пагинации
+//     }
+//   }
+// }

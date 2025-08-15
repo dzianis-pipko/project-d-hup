@@ -1,0 +1,86 @@
+@import "../utils/variables";
+@import "../utils/mixins";
+
+.unevenBlockDecorRotate {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  bottom: 10px;
+  right: 10px;
+  background-color: $c_white;
+  border-radius: 32px;
+  transform: rotate(-1deg);
+
+  @media (max-width: 1050px) {
+    transform: rotate(0deg);
+    top: 0px;
+    left: 0px;
+    bottom: 0px;
+    right: 0px;
+    border-radius: 0px;
+  }
+}
+
+.unevenBlockDecorRotateLeft {
+  transform: rotate(1deg);
+  @media (max-width: 1050px) {
+    transform: rotate(0deg);
+  }
+}
+
+.unevenBlockDecorRotateBG {
+  background-color: $c_blue;
+  border-radius: 16px;
+  @media (max-width: 1050px) {
+    transform: rotate(1deg);
+    left: 15px;
+    right: 15px;
+    border-radius: 16px;
+  }
+}
+
+.unevenBlockContent {
+  width: 100%;
+  padding-top: 99.83px;
+  padding-bottom: 110px;
+  position: relative;
+  overflow: hidden;
+
+  @media (max-width: 820px) {
+    border-radius: 0px;
+  }
+  @media (max-width: 650px) {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+}
+
+.unevenBlockContentPadding {
+  padding-top: 48px;
+  padding-bottom: 58.33px;
+
+  @media (max-width: 990px) {
+    padding-top: 36px;
+    padding-bottom: 30px;
+  }
+}
+
+.unevenBlockContentPaddingBlue {
+  padding-top: 67px;
+  padding-bottom: 49.69px;
+
+  @media (max-width: 990px) {
+    padding-top: 50.97px;
+    padding-bottom: 43.97px;
+  }
+}
+
+.unevenBlockContentPaddingSecond {
+  padding-top: 112px;
+  padding-bottom: 112.71px;
+
+  @media (max-width: 990px) {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+}

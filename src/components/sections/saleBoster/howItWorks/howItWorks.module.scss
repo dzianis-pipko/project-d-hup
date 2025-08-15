@@ -1,0 +1,262 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.howItWorks {
+  width: 100%;
+  margin-top: 140px;
+
+  .header {
+    display: flex;
+    flex-direction: row;
+    gap: 26px;
+    margin-bottom: 36px;
+
+    @media (max-width: 660px) {
+      gap: 0;
+      justify-content: space-between;
+    }
+  }
+
+  h2 {
+    color: $c_black;
+    font-family: $velaSans;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 72px; /* 112.5% */
+
+    max-width: 600px;
+
+    img {
+      margin-top: 4px;
+    }
+
+    span {
+      font-weight: 700;
+    }
+
+    @media (max-width: 990px) {
+      font-size: 32px;
+      line-height: 100%; /* 32px */
+      margin-bottom: 33px;
+      width: 100px;
+      // text-align: center;
+    }
+    @media (max-width: 550px) {
+      text-align: left;
+    }
+  }
+
+  &Container {
+    width: 100%;
+    height: inherit;
+    display: flex;
+    gap: 12px;
+    padding: 40px;
+    border: 1px dashed #979797;
+    border-radius: 15px;
+
+    @media (max-width: 990px) {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    @media (width <= 440px) {
+      padding: 10px;
+    }
+  }
+
+  &Item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    width: 367px;
+    height: 239px;
+
+    padding-top: 36px;
+    // padding: 36px 0;
+
+    &BG {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      // object-fit: contain;
+      object-position: center;
+      z-index: -1;
+    }
+
+    &BGFirst {
+      @media (max-width: 990px) {
+        content: url("/images/saleBooster/howItWorksBlokFirstMobile.png");
+      }
+    }
+    &BGSecond {
+      @media (max-width: 990px) {
+        content: url("/images/saleBooster/howItWorksBlokSecondMobile.png");
+      }
+    }
+    &BGThird {
+      @media (max-width: 990px) {
+        content: url("/images/saleBooster/howItWorksBlokThirdMobile.png");
+      }
+    }
+
+    &Icon {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 32px;
+
+      @media (max-width: 1280px) {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 20px;
+      }
+
+      @media (max-width: 990px) {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 24px;
+      }
+    }
+
+    &Slug {
+      width: 79px;
+      height: 36px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 30px;
+      background: rgba(52, 102, 234, 0.1);
+      margin-bottom: 24px;
+
+      p {
+        color: $c_blue !important;
+
+        text-align: center;
+        font-family: $velaSans;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 700 !important;
+        line-height: 100%; /* 16px */
+        text-transform: uppercase;
+      }
+
+      @media (max-width: 1280px) {
+        margin-bottom: 14px;
+      }
+
+      @media (max-width: 990px) {
+        margin-bottom: 24px;
+      }
+    }
+
+    &SlugFirst {
+      border-radius: 30px;
+      background: #f5f6f7;
+    }
+
+    h3 {
+      color: $c_black;
+
+      text-align: center;
+      font-family: $velaSans;
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      margin-bottom: 12px;
+
+      @media (max-width: 1280px) {
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+
+      @media (max-width: 990px) {
+        margin-bottom: 16px;
+      }
+    }
+
+    p {
+      color: $c_black;
+
+      text-align: center;
+      font-family: $velaSans;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 24px; /* 171.429% */
+    }
+
+    @media (max-width: 1280px) {
+      width: 326px;
+      padding-top: 60px;
+    }
+
+    @media (max-width: 990px) {
+      padding-top: 40px;
+    }
+
+    @media (max-width: 990px) {
+      width: 326px;
+      height: 311px;
+    }
+  }
+
+  &ItemFirst {
+    @media (max-width: 990px) {
+      width: 326px;
+      height: 311px;
+    }
+    @media (max-width: 440px) {
+      width: inherit;
+    }
+  }
+  &ItemSecond {
+    @media (max-width: 990px) {
+      width: 326px;
+      height: 311.00012px;
+    }
+  }
+  &ItemThird {
+    @media (max-width: 990px) {
+      width: 299px;
+      height: 310.99997px;
+    }
+  }
+
+  @media (max-width: 990px) {
+    margin-top: 64px;
+  }
+}
+
+.companiesDecor {
+  width: auto;
+  height: auto;
+  position: absolute;
+  width: 500px;
+  top: -100px;
+  right: -430px;
+  z-index: -1;
+
+  @media (max-width: 990px) and (min-width: 661px) {
+    display: none;
+  }
+
+  @media (max-width: 660px) {
+    right: -150px;
+    top: -298px;
+  }
+}
+
+.howItWorksMarginBottom {
+  margin-bottom: 100px;
+
+  @media (max-width: 990px) {
+    margin-bottom: 64px;
+  }
+}

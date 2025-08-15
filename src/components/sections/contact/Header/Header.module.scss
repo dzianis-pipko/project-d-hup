@@ -1,0 +1,18 @@
+.header {
+  max-width: 670px;
+  margin-bottom: 48px;
+  p {
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: 400;
+
+    @media (max-width: 990px) {
+      font-size: 16px;
+      line-height: 27px;
+    }
+  }
+
+  @media (max-width: 990px) {
+    margin-bottom: 20px;
+  }
+}

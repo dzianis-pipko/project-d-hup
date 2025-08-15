@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset 
+    xmlns:xhtml="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+	<loc>https://hyperhub.ai/</loc>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://hyperhub.ai/"/>
+    <xhtml:link
+      rel="alternate"
+      hreflang="vi"
+      href="https://hyperhub.ai/vi"/>
+	<lastmod>2024-04-19T13:47:05+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://hyperhub.ai/prices</loc>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://hyperhub.ai/prices"/>
+    <xhtml:link
+      rel="alternate"
+      hreflang="vi"
+      href="https://hyperhub.ai/vi/prices"/>
+	<lastmod>2024-04-19T13:47:05+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://hyperhub.ai/faq</loc>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://hyperhub.ai/faq"/>
+    <xhtml:link
+      rel="alternate"
+      hreflang="vi"
+      href="https://hyperhub.ai/vi/faq"/>
+	<lastmod>2024-04-19T13:47:05+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://hyperhub.ai/try-for-free</loc>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://hyperhub.ai/try-for-free"/>
+    <xhtml:link
+      rel="alternate"
+      hreflang="vi"
+      href="https://hyperhub.ai/vi/try-for-free"/>
+	<lastmod>2024-04-19T13:47:05+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://hyperhub.ai/products/sales-booster</loc>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://hyperhub.ai/products/sales-booster"/>
+    <xhtml:link
+      rel="alternate"
+      hreflang="vi"
+      href="https://hyperhub.ai/vi/products/sales-booster"/>
+	<lastmod>2024-04-19T13:47:05+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>https://hyperhub.ai/products</loc>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://hyperhub.ai/products"/>
+    <xhtml:link
+      rel="alternate"
+      hreflang="vi"
+      href="https://hyperhub.ai/vi/products"/>
+	<lastmod>2024-04-19T13:47:05+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://hyperhub.ai/blog</loc>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://hyperhub.ai/blog"/>
+    <xhtml:link
+      rel="alternate"
+      hreflang="vi"
+      href="https://hyperhub.ai/vi/blog"/>
+	<lastmod>2024-04-19T13:47:05+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://hyperhub.ai/contact</loc>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://hyperhub.ai/contact"/>
+    <xhtml:link
+      rel="alternate"
+      hreflang="vi"
+      href="https://hyperhub.ai/vi/contact"/>
+	<lastmod>2024-04-19T13:47:05+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>https://hyperhub.ai/products/sales-booster/amazon</loc>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://hyperhub.ai/products/sales-booster/amazon"/>
+    <xhtml:link
+      rel="alternate"
+      hreflang="vi"
+      href="https://hyperhub.ai/vi/products/sales-booster/amazon"/>
+	<lastmod>2024-04-19T13:47:07+01:00</lastmod>
+	<priority>0.6</priority>
+</url>
+<url>
+	<loc>https://hyperhub.ai/products/sales-booster/ebay</loc>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://hyperhub.ai/products/sales-booster/ebay"/>
+    <xhtml:link
+      rel="alternate"
+      hreflang="vi"
+      href="https://hyperhub.ai/vi/products/sales-booster/ebay"/>
+	<lastmod>2024-04-19T13:47:07+01:00</lastmod>
+	<priority>0.6</priority>
+</url>
+<url>
+	<loc>https://hyperhub.ai/products/sales-booster/etsy</loc>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://hyperhub.ai/products/sales-booster/etsy"/>
+    <xhtml:link
+      rel="alternate"
+      hreflang="vi"
+      href="https://hyperhub.ai/vi/products/sales-booster/etsy"/>
+	<lastmod>2024-04-19T13:47:07+01:00</lastmod>
+	<priority>0.6</priority>
+</url>
+<url>
+	<loc>https://hyperhub.ai/products/sales-booster/shopee</loc>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="https://hyperhub.ai/products/sales-booster/shopee"/>
+    <xhtml:link
+      rel="alternate"
+      hreflang="vi"
+      href="https://hyperhub.ai/vi/products/sales-booster/shopee"/>
+	<lastmod>2024-04-19T13:47:07+01:00</lastmod>
+	<priority>0.6</priority>
+</url>
+</urlset>

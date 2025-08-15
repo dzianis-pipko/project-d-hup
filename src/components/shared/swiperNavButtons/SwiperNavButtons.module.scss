@@ -1,0 +1,118 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.navContainer {
+  width: 140px;
+
+  button {
+    background-color: $c_white;
+    padding: 20px;
+    border-radius: 15px;
+
+    &:nth-of-type(1) {
+      transform: rotate(180deg);
+      -webkit-transform: rotate(180deg);
+
+      @supports (-webkit-touch-callout: none) and (not (translate: none)) {
+        & {
+          transform: rotate(180deg);
+        }
+      }
+
+      margin-right: 12px;
+    }
+  }
+}
+
+.numbersContainer {
+  width: fit-content;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  margin: 0 auto;
+  padding-top: 45px;
+
+  button,
+  li {
+    background-color: $c_white;
+    padding: 14px 12px;
+    border-radius: 12px;
+  }
+
+  &NumberButton {
+    text-align: center;
+    width: 47px;
+    height: 57px;
+    font-size: 20px;
+    line-height: 20px;
+    font-weight: 600;
+  }
+
+  .activeButton {
+    border: 1px solid $c_blue;
+    color: $c_blue;
+  }
+
+  .disabledArrowButton {
+    background-color: #cdd3d9;
+    color: white;
+    fill: white;
+  }
+
+  .arrowLeft {
+    background-color: $c_white;
+    width: 47px;
+    height: 57px;
+    border-radius: 15px;
+    background-image: url("/svg/black.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    transform: rotate(180deg);
+
+    &:disabled {
+      background-image: url("/svg/white.svg");
+      background-color: #cdd3d9;
+    }
+  }
+
+  .arrowRight {
+    background-color: $c_white;
+    width: 47px;
+    height: 57px;
+    border-radius: 15px;
+    background-image: url("/svg/black.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+
+    &:disabled {
+      background-image: url("/svg/white.svg");
+      background-color: #cdd3d9;
+    }
+  }
+
+  .buttonPrev {
+    background-color: $c_white;
+    width: 120px;
+    height: 57px;
+    border-radius: 15px;
+    font-size: 20px;
+    line-height: 20px;
+
+    &:disabled {
+      background-color: #cdd3d9;
+    }
+  }
+
+  .buttonNext {
+    background-color: $c_white;
+    width: 120px;
+    height: 57px;
+    border-radius: 15px;
+    font-size: 20px;
+    line-height: 20px;
+
+    &:disabled {
+      background-color: #cdd3d9;
+    }
+  }
+}

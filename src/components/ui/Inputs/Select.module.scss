@@ -1,0 +1,62 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.select {
+  background-size: 24px 24px;
+  width: 100%;
+
+  select {
+    outline: none;
+    box-shadow: none;
+    -webkit-appearance: none;
+    appearance: none;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    flex-shrink: 0;
+    border-radius: 16px;
+    border: 1px solid rgba(52, 102, 234, 0.16);
+    background: #eff1f6;
+
+    font-family: $velaSans;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+  }
+
+  select {
+    height: 56px;
+
+    padding-left: 16px;
+    padding-right: 30px;
+
+    background-size: 24px 24px;
+    background-repeat: no-repeat;
+    background-position: bottom 15px right 10px;
+    background-image: url("/svg/arrow-down.svg");
+
+    color: $c_black;
+  }
+
+  select {
+    &:focus {
+      border-color: $c_blue;
+    }
+
+    &.success {
+      border-color: $c_green;
+    }
+
+    &.invalid {
+      border-color: red;
+    }
+  }
+
+  .placeholder {
+    color: #8592b5;
+    position: absolute;
+    margin-top: 17px;
+    margin-left: 16px;
+  }
+}

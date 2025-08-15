@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="24px" viewBox="0 0 32 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>VN - Vietnam</title>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="32" height="24" rx="4"></rect>
+    </defs>
+    <g id="VN---Vietnam" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g>
+            <mask id="mask-2" fill="white">
+                <use xlink:href="#path-1"></use>
+            </mask>
+            <g id="path-1"></g>
+            <g id="contents" mask="url(#mask-2)" fill-rule="nonzero">
+                <polygon id="base" fill="#F7FCFF" points="0 0 32 0 32 24 0 24"></polygon>
+                <g id="background" fill="#E31D1C">
+                    <rect id="path-3" x="0" y="0" width="32" height="24"></rect>
+                </g>
+                <g id="mark-Clipped" transform="translate(8.8, 3.88)" fill="#FFD221">
+                    <g id="mark" transform="translate(-0, 0)">
+                        <g id="Star-5" transform="translate(0, 0)">
+                            <polygon id="Path" transform="translate(7.3328, 7.7947) rotate(1) translate(-7.3328, -7.7947)" points="7.33707332 12.1005557 2.24413154 15.4649003 3.87151404 9.7025784 0.132766951 6.02160279 5.19523989 5.82256958 7.33707332 0.124489114 9.4789067 5.82256958 14.5327666 5.82256958 10.8026326 9.7025784 12.670743 15.1247938"></polygon>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

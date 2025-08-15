@@ -1,0 +1,295 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.OurProducts {
+}
+
+.OurProductsWrap {
+  .title {
+    font-size: 64px;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 0px;
+    text-align: left;
+    line-height: 72px;
+    margin-bottom: 48px;
+    .decor {
+      font-weight: 700;
+    }
+    @media (max-width: 1100px) {
+      text-align: center;
+    }
+    @media (max-width: 650px) {
+      font-size: 33px;
+      margin-bottom: 16px;
+      line-height: 1;
+      text-align: left;
+    }
+  }
+
+  .titleItems {
+    color: $c_black;
+
+    font-family: $velaSans;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100%; /* 64px */
+    margin-bottom: 40px;
+
+    @media (max-width: 1280px) {
+      text-align: center;
+    }
+    @media (max-width: 650px) {
+      font-size: 32px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 100%; /* 32px */
+      margin-bottom: 32px;
+      text-align: left;
+      margin-top: 40px;
+    }
+  }
+
+  .products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+
+    @media (max-width: 1100px) {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .productsCard {
+      display: block;
+      text-decoration: none;
+      border-radius: 16px;
+      background-color: $c_greenDarkLight;
+      padding: 32px 40px;
+      min-height: 321px;
+      max-width: 392px;
+      color: $c_textColorLink;
+      transition: all 0.2s ease-in-out;
+      position: relative;
+
+      &:hover {
+        background-color: $c_greenHover;
+        transition: all 0.2s ease-in-out;
+      }
+
+      // margin-right: 12px;
+      // margin-bottom: 12px;
+
+      // &:last-child {
+      //   margin-right: 0px;
+      // }
+
+      @media (max-width: 1280px) {
+        margin-right: 0px;
+        margin-bottom: 12px;
+      }
+
+      @media (max-width: 650px) {
+        padding: 24px 26px;
+        min-height: auto;
+        margin-bottom: 8px;
+      }
+
+      .commingSoon {
+        position: absolute;
+        top: -2px;
+        right: -2px;
+        width: 96px;
+        height: 96px;
+        display: none;
+      }
+
+      .commingSoonActive {
+        display: block;
+      }
+
+      .imageFirst {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 24.25px;
+
+        @media (max-width: 650px) {
+          margin-bottom: 16px;
+          width: 32px;
+          height: 32px;
+        }
+      }
+
+      .imgWrap {
+        width: 56px;
+        height: 56px;
+        background-color: $c_greenDark;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 24px;
+
+        .image {
+          width: 24px;
+          height: 24px;
+
+          // @media (max-width: 650px) {
+          //   width: 12px;
+          //   height: 12px;
+          // }
+        }
+        @media (max-width: 650px) {
+          width: 32px;
+          height: 32px;
+          margin-bottom: 16px;
+        }
+      }
+      // .image {
+      //   width: 56px;
+      //   height: 56px;
+      //   margin-bottom: 24px;
+
+      //   @media (max-width: 650px) {
+      //     width: 32px;
+      //     height: 32px;
+      //     margin-bottom: 16px;
+      //   }
+      // }
+      .cardTitleWrap {
+        display: flex;
+        flex-direction: column;
+        // margin-bottom: 24px;
+        margin-bottom: 16px;
+        @media (max-width: 650px) {
+          margin-bottom: 16px;
+        }
+        .cardTitle {
+          display: inline-block;
+          font-size: 24px;
+          // font-size: 22px;
+          font-weight: 700;
+          font-style: normal;
+          letter-spacing: 0px;
+          text-align: left;
+          // margin-right: 6px;
+          margin-bottom: 4px;
+          text-decoration: none;
+          @media (max-width: 650px) {
+            font-size: 24px;
+          }
+        }
+        .bage {
+          text-decoration: none;
+          opacity: 0.35;
+          font-size: 24px;
+          // font-size: 22px;
+          font-weight: 400;
+          font-style: normal;
+          letter-spacing: 0px;
+          text-align: left;
+          @media (max-width: 650px) {
+            font-size: 24px;
+          }
+        }
+      }
+      .desc {
+        font-size: 14px;
+        font-weight: 500;
+        font-style: normal;
+        letter-spacing: 0px;
+        text-align: left;
+        line-height: 24px;
+        text-decoration: none;
+      }
+    }
+  }
+  .productsFlexWrap {
+    flex-wrap: wrap;
+    @media (max-width: 1280px) {
+      flex-direction: column;
+      align-items: center;
+    }
+    .productsCard {
+      width: 392px;
+
+      @media (max-width: 990px) {
+        width: auto;
+        max-width: 392px;
+      }
+    }
+  }
+}
+
+.OurProductsMod {
+  margin-bottom: 144px;
+
+  @media (max-width: 990px) {
+    margin-bottom: 80px;
+  }
+}
+
+.productsCardFirst {
+  background: #236ffd14 !important;
+
+  &:not([disabled]):hover {
+    background: rgba(0, 89, 255, 0.1) !important;
+  }
+
+  // &:hover {
+  //   background: rgba(20, 102, 253, 0.08) !important;
+  // }
+}
+
+.productsCardSecond {
+  background-color: $c_yellowLight !important;
+
+  &:not([disabled]):hover {
+  }
+
+  // &:hover {
+  //   background-color: $c_yellowHover !important;
+  // }
+}
+
+.productsCardThird {
+  background-color: $c_pinkLight !important;
+
+  // &:not([disabled]):hover {}
+
+  &:hover {
+    // background-color: $c_pinkHover !important;
+  }
+}
+
+.productsCardFourth {
+  background-color: #29b0fc14 !important;
+
+  // &:not([disabled]):hover {}
+
+  &:hover {
+    // background-color: rgba(0, 133, 177, 0.078) !important;
+    background-color: rgba(0, 191, 255, 0.141) !important;
+  }
+}
+
+.imgWrapSecond {
+  background-color: $c_yellowDark !important;
+}
+.imgWrapThird {
+  background-color: $c_pinkDark !important;
+}
+
+.cardDisabled {
+  pointer-events: none;
+  cursor: default;
+  background-color: $c_backgroundDisable !important;
+}
+
+.cardDisabledMod {
+  pointer-events: none;
+  cursor: default;
+  background-color: $c_white !important;
+}

@@ -1,0 +1,100 @@
+@import "../utils/variables";
+@import "../utils/mixins";
+
+.breadcrumbs {
+  width: 100%;
+  position: relative;
+  margin-top: 42px;
+  min-height: auto;
+  margin-bottom: 90px;
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    width: 100%;
+    min-height: 56px;
+    background-color: $c_white;
+    border-radius: 16px;
+    box-shadow:
+      0px 12px 36px 0px rgba(0, 0, 0, 0.08),
+      0px 0px 44px 14px rgba(0, 0, 0, 0.03) inset;
+    padding: 10px 32px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 29.33px;
+
+    @media (max-width: 550px) {
+      gap: 20px;
+      min-height: 56px;
+      height: max-content;
+    }
+
+    @media (max-width: 500px) {
+      padding-top: 15px;
+      padding-bottom: 15px;
+    }
+
+    li {
+      text-decoration: none;
+      display: flex;
+      position: relative;
+      margin-right: 24px;
+
+      &:not(:last-child)::after {
+        content: "";
+        text-decoration: none;
+        display: block;
+        width: 5.19px;
+        height: 8.49px;
+        background-image: url("/svg/breadcrunbs-arrow-right.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        position: absolute;
+        top: 50%;
+        right: -29.48px;
+        transform: translateY(-50%);
+      }
+
+      a {
+        display: flex;
+        align-items: center;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 24px; /* 171.429% */
+        text-decoration: none;
+        color: $c_text;
+      }
+
+      .breadcrumbsHomeIcon {
+        width: 14.67px;
+        height: 13.1px;
+      }
+
+      &:last-child {
+        text-decoration: none;
+        color: $c_text;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 24px; /* 171.429% */
+        opacity: 0.5;
+        margin-right: 0;
+      }
+    }
+  }
+
+  @media (max-width: 650px) {
+    margin-top: 16px;
+    margin-bottom: 40px;
+  }
+}
+
+.marginMod {
+  margin-bottom: 64px;
+}

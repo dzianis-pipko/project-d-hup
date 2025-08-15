@@ -1,0 +1,5 @@
+.swiper-slide.swiper-slide-prev,
+.swiper-slide.swiper-slide-next,
+.swiper-slide.swiper-slide-active {
+  opacity: 1; /* Устанавливаем полную прозрачность для активных и соседних слайдов */
+}

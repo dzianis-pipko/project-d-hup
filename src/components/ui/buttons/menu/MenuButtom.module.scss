@@ -1,0 +1,116 @@
+@import "@/app/scss/utils/variables";
+@import "@/app/scss/utils/mixins";
+
+.menuWrap {
+  border-radius: 16px;
+  box-shadow:
+    0px 0px 44px 14px rgba(0, 0, 0, 0.03) inset,
+    0px 12px 36px rgba(0, 0, 0, 0.077348);
+  opacity: 1;
+  background-color: $c_white;
+  min-width: 111px;
+  height: 56px;
+  padding-right: 25px;
+  padding-left: 23px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  display: none;
+  transition: all 0.2s ease-in-out;
+  z-index: 100;
+  @media (max-width: 990px) {
+    display: flex;
+    margin-right: 15px;
+  }
+
+  @media (max-width: 650px) {
+    margin-right: 0px;
+  }
+
+  .menuWrapDecor {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    justify-content: center;
+    width: 14px;
+    height: 20px;
+    margin-right: 5px;
+
+    .menuWrapDecorItem {
+      display: inline-block;
+      width: 12px;
+      height: 2px;
+      background-color: $c_black;
+      transition:
+        transform 0.5s ease,
+        opacity 0.2s ease;
+
+      @supports (-webkit-touch-callout: none) and (not (translate: none)) {
+        & {
+          margin-bottom: 4px;
+        }
+      }
+
+      &:last-child {
+        margin-bottom: 0px;
+      }
+    }
+
+    .menuWrapDecorItemTop {
+      display: inline-block;
+      width: 14px;
+      height: 2px;
+      background-color: $c_black;
+      transition:
+        transform 0.5s ease,
+        opacity 0.2s ease;
+      -webkit-transform: translateY(3px) translateX(-2px) rotate(45deg);
+      transform: translateY(3px) translateX(-2px) rotate(45deg);
+
+      @supports (-webkit-touch-callout: none) and (not (translate: none)) {
+        & {
+          transform: translateY(1px) translateX(-2px) rotate(45deg);
+        }
+      }
+
+      &:last-child {
+        margin-bottom: 0px;
+      }
+    }
+
+    .menuWrapDecorItemBottom {
+      display: inline-block;
+      width: 14px;
+      height: 2px;
+      background-color: $c_black;
+      -webkit-transform: translateY(-3px) translateX(-2px) rotate(-45deg);
+      transform: translateY(-3px) translateX(-2px) rotate(-45deg);
+      transition:
+        transform 0.5s ease,
+        opacity 0.2s ease;
+
+      @supports (-webkit-touch-callout: none) and (not (translate: none)) {
+        & {
+          transform: translateY(-1px) translateX(-2px) rotate(-45deg);
+        }
+      }
+
+      &:last-child {
+        margin-bottom: 0px;
+      }
+    }
+  }
+  .menuTitle {
+    font-size: 16px;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 0px;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .menuWrapMod {
+    margin-right: 0px;
+  }
+}

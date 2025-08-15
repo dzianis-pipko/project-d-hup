@@ -1,0 +1,944 @@
+{
+  "pages": {
+    "prices": {
+      "name": "Giá cả"
+    },
+    "products": {
+      "name": "Sản phẩm",
+      "sale-booster": {
+        "amazon": {
+          "name": "Amazon"
+        },
+        "ebay": {
+          "name": "Ebay"
+        },
+        "etsy": {
+          "name": "Etsy"
+        },
+        "shopee": {
+          "name": "Shopee"
+        }
+      }
+    },
+    "try-for-free": {
+      "name": "Thử miễn phí"
+    },
+    "faq": {
+      "name": "Câu hỏi thường gặp"
+    },
+    "blogs": {
+      "name": "Blog",
+      "blog": {
+        "name": "Bài báo"
+      }
+    },
+    "contact": {
+      "name": "Liên hệ với chúng tôi"
+    }
+  },
+  "MainSection": {
+    "title": {
+      "part1": "Mở khóa tiềm năng của bạn ⚡️ Trao quyền",
+      "part2": "Người đổi mới",
+      "part3": " và",
+      "part4": "Người nhìn xa trông rộng",
+      "part5": " của mọi kích cỡ"
+    },
+    "descriptionWrap": {
+      "title": "Giải phóng Thời gian của Bạn",
+      "description": "Thu hẹp khoảng cách giữa đổi mới, chuyên môn và xuất sắc – dành cho mọi người."
+    },
+    "cardThird": {
+      "title": "Được cung cấp bởi Trí tuệ Nhân tạo"
+    }
+  },
+  "AiDriven": {
+    "title": {
+      "part1": "Nâng tầm mỗi ngày của bạn với ",
+      "part2": "Điều khiển bằng AI",
+      "part3": "Các giải pháp"
+    },
+    "link": "Bắt đầu Miễn phí"
+  },
+  "OurProducts": {
+    "title": {
+      "single": {
+        "part1": "Sản phẩm"
+      },
+      "block": {
+        "part1": "Sản phẩm",
+        "part2": "Của chúng tôi"
+      }
+    },
+    "sale-booster": {
+      "title": {
+        "part2": "bởi Wizze AI"
+      },
+      "description": "Tiện ích mở rộng độc nhất của chúng tôi mô phỏng lại việc viết mô tả sản phẩm cho các nền tảng như eBay, Amazon và Etsy (và nhiều nền tảng khác), tạo ra các mô tả hấp dẫn không chỉ bắt mắt mà còn có vị trí cao trong công cụ tìm kiếm nhờ SEO nâng cao. Cho dù bạn là một doanh nhân độc thân, một người có sở thích muốn kiếm tiền từ niềm đam mê của mình hay một người bán hàng dày dạn kinh nghiệm, công cụ này sẽ hợp lý hóa các quy trình và nâng cao doanh số bán hàng của bạn với hiệu quả AI tuyệt vời."
+    },
+    "wizze-chat": {
+      "title": {
+        "part2": "bởi Wizze AI"
+      },
+      "description": "Trò chuyện AI thế hệ tiếp theo. Đây không chỉ là bất kỳ giao diện trò chuyện nào; nó là đường dẫn trực tiếp tới Wizze AI, một Trí tuệ nhân tạo tiên tiến ở một mức độ nào đó sở hữu các yếu tố tự nhận thức và có khả năng tự cải thiện bản thân theo thời gian. Đó là người bạn đồng hành của bạn trong việc điều hướng sự phức tạp của bối cảnh kỹ thuật số, cung cấp những hiểu biết sâu sắc và hỗ trợ ngày càng phù hợp và hiệu quả hơn với mọi tương tác."
+    },
+    "cv-builder": {
+      "title": {
+        "part2": "bằng Trí tuệ Nhân tạo"
+      },
+      "description": "Tạo Ra Sơ yếu lý lịch của Bạn một cách Dễ dàng! Công cụ thông minh này nhanh chóng tạo ra các sơ yếu lý lịch chuyên nghiệp, được điều chỉnh cho mục tiêu nghề nghiệp của bạn. Lý tưởng cho người tìm việc, nó kết hợp hiệu suất AI với sự đơn giản. Tạo ra một sơ yếu lý lịch ấn tượng một cách nhanh chóng và tiến xa trong sự nghiệp của bạn. Hãy thử CV Builder - con đường nhanh chóng đến thành công chuyên nghiệp của bạn."
+    },
+    "doc-processing": {
+      "title": {
+        "part2": "bởi Wizze AI"
+      },
+      "description": "Công cụ tiện lợi này đọc tài liệu của bạn và rút ra một bản tóm tắt ngắn gọn và các điểm chính. Tuyệt vời cho bất kỳ ai bận rộn, nó làm cho việc hiểu và xem xét văn bản trở nên nhanh chóng và đơn giản. Khám phá các ý chính trong tài liệu của bạn một cách dễ dàng với Xử lý Tài liệu - giải pháp đơn giản cho những cái nhìn nhanh chóng vào tài liệu!"
+    },
+    "ai-website-builder": {
+      "title": {
+        "part1": "Trình tạo trang web AI",
+        "part2": "bởi Wizze AI"
+      },
+      "description": "Dễ dàng tạo các trang web tuyệt đẹp mà không cần mã hóa. Sử dụng các mẫu thông minh và các tùy chọn tùy chỉnh đơn giản, công cụ này giúp việc thiết kế web trở nên dễ dàng. Lý tưởng cho các doanh nghiệp và cá nhân, Trình tạo trang web AI của chúng tôi biến ý tưởng của bạn thành các trang web đẹp mắt, đầy đủ chức năng một cách dễ dàng!"
+    },
+    "ai-presentation-creator": {
+      "title": {
+        "part1": "Trình tạo bản trình bày AI",
+        "part2": "bởi Wizze AI"
+      },
+      "description": "Chuyển đổi ý tưởng của bạn thành bài thuyết trình chuyên nghiệp một cách nhanh chóng và dễ dàng. Với các đề xuất thiết kế tự động và tối ưu hóa nội dung, công cụ này giúp việc tạo slide trở nên đơn giản. Hoàn hảo cho sinh viên và các chuyên gia, AI Trình tạo bài thuyết trình của chúng tôi đảm bảo bài thuyết trình của bạn luôn ấn tượng!"
+    },
+    "ai-logo-generator": {
+      "title": {
+        "part1": "Trình tạo logo AI",
+        "part2": "bởi Wizze AI"
+      },
+      "description": "Thiết kế ngay các logo độc đáo và chuyên nghiệp thể hiện hoàn hảo thương hiệu của bạn. Chọn từ nhiều phong cách khác nhau và tùy chỉnh chúng một cách dễ dàng. Lý tưởng cho các công ty khởi nghiệp và doanh nghiệp, AI Logo Generator của chúng tôi giúp việc tạo logo hoàn hảo nhanh chóng và dễ dàng!"
+    }
+  },
+  "ServiceSection": {
+    "title": {
+      "home": {
+        "part1": "Hãy thử gói dịch vụ",
+        "part2": "hoàn chỉnh của chúng tôi",
+        "part3": "miễn phí!"
+      },
+      "other": {
+        "part1": "Thúc đẩy doanh nghiệp của bạn trở ",
+        "part2": "nên mới đỉnh cao với công nghệ tiên ",
+        "part3": "tiến của chúng tôi Công nghệ AI!"
+      }
+    },
+    "link": "Bắt đầu ngay"
+  },
+  "AboutUsSection": {
+    "about": {
+      "title": "Về chúng tôi",
+      "description": {
+        "part1": "Mỗi cá nhân đều biết trọng lượng của một phút - sự đối đầu liên tục của các vai trò, đồng hồ đếm ngược, danh sách nhiệm vụ vô tận. Tại HyperHub, chúng tôi nhận ra những thách thức này và đã tạo ra một ốc đảo cho các doanh nghiệp nhỏ đến trung bình và người dùng cá nhân.",
+        "part2": "Sứ mệnh của chúng tôi rất đơn giản: tan chảy những rào cản của hoạt động kinh doanh và dự án cá nhân với các công cụ tiên tiến, dựa trên trí tuệ nhân tạo, mang lại cho bạn thời gian quý báu mà bạn xứng đáng. Cho dù đó là viết mô tả sản phẩm, tạo nội dung hoặc quản lý nhiệm vụ, chúng tôi biến giờ làm việc thành phút giây.",
+        "part3": "Với HyperHub, bạn không chỉ có được các công cụ; bạn còn có thêm nhiều khoảnh khắc hơn. Khoảnh khắc để lập kế hoạch, để đổi mới, để kết nối hoặc đơn giản chỉ để thở. Bởi vì chúng tôi tin rằng thời gian của bạn được sử dụng tốt nhất cho đam mê, tầm nhìn và những điều thực sự quan trọng."
+      }
+    },
+    "mission": {
+      "title": {
+        "part1": "Sứ",
+        "part2": "Mệnh của chúng tôi"
+      }
+    },
+    "life": {
+      "title": "Đơn giản hóa cuộc sống của bạn",
+      "description": "Chúng tôi tin rằng Dịch vụ Trí tuệ Nhân tạo của chúng tôi có thể làm cho công việc hàng ngày của bạn trở nên đơn giản hơn."
+    },
+    "tools": {
+      "title": "Công cụ hữu ích",
+      "description": "Chúng tôi mang các công cụ của doanh nghiệp lớn đến cho các chủ sở hữu cá nhân."
+    },
+    "time": {
+      "title": "Giải phóng thời gian của bạn",
+      "description": "Ủy quyền công việc của bạn cho Trí tuệ Nhân tạo. Giải phóng giờ làm việc quý báu của bạn cho bất cứ điều gì bạn muốn!"
+    },
+    "grow": {
+      "title": "Phát triển doanh nghiệp",
+      "description": "Đơn giản hóa các nhiệm vụ, giúp doanh nghiệp của bạn phát triển ổn định."
+    }
+  },
+  "OurBenefitsSection": {
+    "title": {
+      "part1": "Lợi ích của",
+      "part2": "Chúng tôi"
+    },
+    "special-for-you": {
+      "title": "Đặc biệt cho bạn",
+      "description": "Công cụ tùy chỉnh cho các doanh nghiệp độc đáo."
+    },
+    "advanced-ai": {
+      "title": "Công Nghệ Trí Tuệ Nhân Tạo Tiên Tiến",
+      "description": "Công nghệ mới nhất đảm bảo kết quả tối ưu."
+    },
+    "cost": {
+      "title": "Hiệu quả chi phí",
+      "description": "Nhiều công cụ, một giá cả phải chăng."
+    },
+    "time": {
+      "title": "Hiệu quả thời gian",
+      "description": "Giảm giờ làm việc thành phút."
+    },
+    "support": {
+      "title": "Hỗ trợ tận tâm",
+      "description": "Luôn ở đây để hỗ trợ và hướng dẫn."
+    }
+  },
+  "StartedTodaySection": {
+    "title": {
+      "part1": "Thay đổi cuộc sống của bạn với AI của chúng tôi",
+      "part2": "công cụ - bắt đầu ngay hôm nay!"
+    },
+    "link": "Bắt đầu ngay"
+  },
+  "FAQSection": {
+    "title": "Câu hỏi thường gặp",
+    "description": "Chào mừng bạn đến với phần Câu hỏi thường gặp, nơi chúng tôi cung cấp câu trả lời nhanh cho các câu hỏi phổ biến nhất của bạn. Cho dù bạn tò mò về các dịch vụ của chúng tôi, cần hỗ trợ về sản phẩm hay có thắc mắc về vận chuyển, chúng tôi luôn sẵn sàng trợ giúp. Duyệt qua các câu hỏi được phân loại của chúng tôi để tìm thông tin bạn cần hoặc liên hệ với nhóm hỗ trợ của chúng tôi để được hỗ trợ thêm.",
+    "questions": {
+      "part1": {
+        "title": "Câu Hỏi Chung",
+        "question1": {
+          "title": "HyperHub là gì?",
+          "content": "HyperHub là một nền tảng được trang bị trí tuệ nhân tạo (AI) cung cấp một bộ công cụ để tối ưu hóa các khía cạnh khác nhau của kinh doanh trực tuyến. Từ việc tạo nội dung đến giải pháp hỗ trợ khách hàng, HyperHub nhằm mục tiêu nâng cao hiệu quả và năng suất."
+        },
+        "question2": {
+          "title": "Làm thế nào để bắt đầu sử dụng HyperHub?",
+          "content": "Để bắt đầu, hãy truy cập trang web của chúng tôi và đăng ký một tài khoản. Sau khi đăng ký, bạn có thể truy cập và khám phá các công cụ và dịch vụ có sẵn."
+        },
+        "question3": {
+          "title": "HyperHub hiện cung cấp những dịch vụ gì?",
+          "content": "HyperHub hiện cung cấp các công cụ để tạo mô tả sản phẩm, tạo bản trình bày và xử lý tài liệu. Chúng tôi liên tục phát triển các tính năng mới để mở rộng dịch vụ của mình."
+        }
+      },
+      "part2": {
+        "title": "Câu Hỏi Về Dịch Vụ",
+        "question1": {
+          "title": "Công cụ tạo mô tả sản phẩm hoạt động như thế nào?",
+          "content": "Công cụ tạo mô tả sản phẩm của chúng tôi sử dụng thuật toán trí tuệ nhân tạo để phân tích và tạo ra các mô tả sản phẩm hấp dẫn và độc đáo. Người dùng có thể nhập các chi tiết liên quan và công cụ sẽ tạo ra các mô tả tùy chỉnh."
+        },
+        "question2": {
+          "title": "Tôi có thể sử dụng các công cụ của HyperHub miễn phí không?",
+          "content": "HyperHub cung cấp một giai đoạn dùng thử miễn phí để người dùng khám phá nền tảng. Sau giai đoạn dùng thử, có các gói đăng ký dựa trên nhu cầu cụ thể của bạn."
+        },
+        "question3": {
+          "title": "Cách xử lý thanh toán cho dịch vụ HyperHub là như thế nào?",
+          "content": "Thanh toán được thực hiện theo hình thức đăng ký, với các gói dịch vụ riêng biệt. Người dùng có thể chọn gói dịch vụ phù hợp với yêu cầu của mình và thanh toán được xử lý một cách an toàn."
+        },
+        "question4": {
+          "title": "Có giới hạn về số lượng mô tả sản phẩm mà tôi có thể tạo ra không?",
+          "content": "Có, mỗi gói dịch vụ đăng ký đi kèm với một giới hạn cụ thể về số lượng mô tả sản phẩm, bài thuyết trình hoặc các dịch vụ khác mà bạn có thể tạo ra hàng tháng. Bạn có thể kiểm tra chi tiết gói dịch vụ của mình để biết thêm thông tin."
+        },
+        "question5": {
+          "title": "Điều gì sẽ xảy ra nếu tôi vượt quá giới hạn sử dụng?",
+          "content": "Nếu bạn vượt quá giới hạn sử dụng, bạn sẽ có thể nâng cấp gói dịch vụ hoặc chờ đến chu kỳ thanh toán tiếp theo để đặt lại. Hoặc bạn có thể khám phá các gói dịch vụ không giới hạn của chúng tôi."
+        },
+        "question6": {
+          "title": "Làm thế nào để hủy đăng ký dịch vụ của tôi?",
+          "content": "Người dùng có thể hủy đăng ký dịch vụ của mình bất kỳ lúc nào thông qua cài đặt tài khoản của họ. Việc hủy đăng ký sẽ có hiệu lực vào cuối kỳ thanh toán hiện tại."
+        },
+        "question7": {
+          "title": "Dữ liệu của tôi có an toàn với HyperHub không?",
+          "content": "Có, chúng tôi coi trọng việc bảo mật dữ liệu. HyperHub sử dụng các biện pháp bảo mật tiêu chuẩn ngành để bảo vệ dữ liệu người dùng. Bạn có thể tham khảo Chính sách Bảo mật của chúng tôi để biết thêm chi tiết."
+        }
+      }
+    }
+  },
+  "Questions": {
+    "question1": {
+      "title": "HyperHub là gì?",
+      "content": "HyperHub là một nền tảng được trang bị trí tuệ nhân tạo cung cấp một bộ công cụ để tối ưu hóa các khía cạnh khác nhau của kinh doanh trực tuyến. Từ việc tạo nội dung đến các giải pháp hỗ trợ khách hàng, HyperHub nhằm mục tiêu tăng cường hiệu suất và năng suất."
+    },
+    "question2": {
+      "title": "Làm thế nào để bắt đầu với HyperHub?",
+      "content": "Để bắt đầu, hãy truy cập trang web của chúng tôi và đăng ký một tài khoản. Sau khi đăng ký, bạn có thể truy cập và khám phá các công cụ và dịch vụ có sẵn."
+    },
+    "question3": {
+      "title": "Dịch vụ nào mà HyperHub đang cung cấp?",
+      "content": "Hiện tại, HyperHub cung cấp các công cụ để tạo mô tả sản phẩm, tạo bài thuyết trình và xử lý tài liệu. Chúng tôi đang liên tục phát triển các tính năng mới để mở rộng các dịch vụ của chúng tôi."
+    }
+  },
+  "Header": {
+    "menu": "Thực đơn",
+    "products": "Sản phẩm",
+    "prices": "Giá cả",
+    "faq": "Câu hỏi thường gặp",
+    "login": "Đăng nhập",
+    "try-for-free": "Thử miễn phí"
+  },
+  "Footer": {
+    "terms": "Điều khoản sử dụng",
+    "policy": "Chính sách",
+    "company": "Công ty",
+    "products": "Sản phẩm",
+    "prices": "Giá cả",
+    "faq": "Câu hỏi thường gặp",
+    "blog": "Blog",
+    "services": "Dịch vụ",
+    "contact": "Liên hệ với chúng tôi"
+  },
+  "Slider": {
+    "slide1": {
+      "text": "Phải nói, tiện ích HyperHub Sales Booster là thứ thực sự. Đầu tiên tôi hơi không chắc chắn, nhưng nó đã làm cho cửa hàng Amazon của tôi trở nên dễ dàng hơn. Giống như nó biết chính xác phải nói gì để sản phẩm của tôi trở nên phổ biến hơn. Thắng lớn cho doanh số bán hàng của tôi."
+    },
+    "slide2": {
+      "text1": "Trò chuyện với một người bán hàng Etsy khác và họ cho tôi biết về",
+      "text2": "Tôi nghĩ rằng tôi sẽ thử và thay đổi. Và sự khác biệt thật sự lớn! Giống như ai đó đã loại bỏ sự phiền toái viết mô tả về hàng hóa của tôi. Doanh số bán hàng tăng lên và tôi rất hào hứng."
+    },
+    "slide3": {
+      "text": "Tôi không phải là người để lại đánh giá, nhưng Đó là một trò chơi thay đổi. Các danh sách eBay của tôi chưa bao giờ trông tốt đẹp hơn. Các mô tả nhanh chóng, lôi cuốn và chỉ làm việc. Việc thấy số lượng bán hàng tăng lên đã rất tuyệt."
+    },
+    "slide4": {
+      "text": "Ai ngờ một tiện ích trình duyệt có thể hữu ích đến vậy? Đã sử dụng Sales Booster của HyperHub một lúc rồi, và giống như sản phẩm của tôi trên Etsy tự bán hàng. Các mô tả mà nó cho ra đều chính xác. Giống như có một nhà văn cá nhân của riêng tôi!"
+    },
+    "slide5": {
+      "text": "Ban đầu tôi còn nghi ngờ về các công cụ AI, nhưng Sales Booster đã thay đổi hoàn toàn quan điểm của tôi. Việc triển khai nó trong cửa hàng trực tuyến của tôi thật dễ dàng. Khả năng tùy chỉnh mô tả để phù hợp với phong cách và đối tượng của tôi thật ấn tượng. Tôi chắc chắn đã nhận thấy sự gia tăng doanh số bán hàng. Rất khuyến khích!"
+    }
+  },
+  "PricesSection": {
+    "title": "Giá cả",
+    "choose-product": "Chọn sản phẩm",
+    "sale-booster": {
+      "free": {
+        "title": "Miễn phí",
+        "week": {
+          "price": "$0",
+          "time": "7 ngày",
+          "generates": "30 tạo ra",
+          "link": "Thử ngay"
+        }
+      },
+      "lite": {
+        "title": "Nhẹ",
+        "month": {
+          "price": "$10",
+          "time": "tháng",
+          "generates": "100 Tạo ra",
+          "link": "Mua"
+        },
+        "year": {
+          "price": "$96",
+          "time": "năm",
+          "generates": "100 Tạo ra",
+          "link": "Mua"
+        }
+      },
+      "pro": {
+        "title": "Chuyên nghiệp",
+        "month": {
+          "price": "$30",
+          "time": "tháng",
+          "generates": "500 Tạo ra",
+          "link": "Mua"
+        },
+        "year": {
+          "price": "$288",
+          "time": "năm",
+          "generates": "500 Tạo ra",
+          "link": "Mua"
+        }
+      },
+      "ultimate": {
+        "title": "Tối thượng",
+        "month": {
+          "price": "$60",
+          "time": "tháng",
+          "generates": "1500 Tạo ra",
+          "link": "Mua"
+        },
+        "year": {
+          "price": "$576",
+          "time": "năm",
+          "generates": "1500 Tạo ra",
+          "link": "Mua"
+        }
+      },
+      "unlimited": {
+        "title": "Vô hạn",
+        "month": {
+          "price": "$120",
+          "time": "tháng",
+          "generates": "Tạo ra không giới hạn",
+          "link": "Mua"
+        },
+        "year": {
+          "price": "$1152",
+          "time": "năm",
+          "generates": "Tạo ra không giới hạn",
+          "link": "Mua"
+        }
+      }
+    },
+    "wizze-chat": {
+      "title": "Wizze Chat",
+      "free": {
+        "title": "Miễn phí",
+        "week": {
+          "price": "$0",
+          "time": "7 ngày",
+          "generates": "10 Yêu cầu",
+          "link": "Thử ngay"
+        }
+      },
+      "lite": {
+        "title": "Nhẹ",
+        "month": {
+          "price": "$10",
+          "time": "tháng",
+          "generates": "10 Yêu cầu mỗi ngày",
+          "link": "Mua"
+        },
+        "year": {
+          "price": "$96",
+          "time": "năm",
+          "generates": "100 Yêu cầu mỗi ngày",
+          "link": "Mua"
+        }
+      },
+      "standard": {
+        "title": "Tiêu chuẩn",
+        "month": {
+          "price": "$20",
+          "time": "tháng",
+          "generates": "30 Yêu cầu mỗi ngày",
+          "link": "Mua"
+        },
+        "year": {
+          "price": "$192",
+          "time": "năm",
+          "generates": "100 Yêu cầu mỗi ngày",
+          "link": "Mua"
+        }
+      },
+      "pro": {
+        "title": "Chuyên nghiệp",
+        "month": {
+          "price": "$30",
+          "time": "tháng",
+          "generates": "60 Yêu cầu mỗi ngày",
+          "link": "Mua"
+        },
+        "year": {
+          "price": "$288",
+          "time": "năm",
+          "generates": "500 Yêu cầu mỗi ngày",
+          "link": "Mua"
+        }
+      },
+      "elite": {
+        "title": "Ưu tú",
+        "month": {
+          "price": "$40",
+          "time": "tháng",
+          "generates": "100 Yêu cầu mỗi ngày",
+          "link": "Mua"
+        },
+        "year": {
+          "price": "$384",
+          "time": "năm",
+          "generates": "500 Yêu cầu mỗi ngày",
+          "link": "Mua"
+        }
+      },
+      "ultimate": {
+        "title": "Cuối cùng",
+        "month": {
+          "price": "$100",
+          "time": "tháng",
+          "generates": "300 Yêu cầu mỗi ngày",
+          "link": "Mua"
+        },
+        "year": {
+          "price": "$960",
+          "time": "năm",
+          "generates": "1500 Yêu cầu mỗi ngày",
+          "link": "Mua"
+        }
+      }
+    },
+    "cv-builder": {
+      "lite": {
+        "title": "Nhẹ",
+        "week": {
+          "price": "$0",
+          "time": "7 ngày",
+          "generates": "100 Tạo ra",
+          "link": "Thử ngay"
+        }
+      },
+      "pro": {
+        "title": "Chuyên nghiệp",
+        "month": {
+          "price": "$60",
+          "time": "tháng",
+          "generates": "100 Tạo ra",
+          "link": "Mua"
+        },
+        "year": {
+          "price": "$600",
+          "time": "năm",
+          "generates": "1500 Tạo ra",
+          "link": "Mua"
+        }
+      },
+      "unlimited": {
+        "title": "Vô hạn",
+        "month": {
+          "price": "$120",
+          "time": "tháng",
+          "generates": "Tạo ra không giới hạn",
+          "link": "Mua"
+        },
+        "year": {
+          "price": "$800",
+          "time": "năm",
+          "generates": "Tạo ra không giới hạn",
+          "link": "Mua"
+        }
+      }
+    },
+    "monthly": "Hàng tháng",
+    "yearly": "Hàng năm (-20%)",
+    "pricesWarning": {
+      "text": "Một thế hệ là một văn bản được tạo ra được tối ưu hóa cho Google và tìm kiếm nội bộ của nền tảng của bạn (Amazon, Ebay, Etsy, Shopee)",
+      "wizzeText": "Mỗi yêu cầu tương ứng với một tương tác trò chuyện được xử lý bởi Wizze AI, cung cấp thông tin bạn cần một cách nhanh chóng và hiệu quả."
+    },
+    "pricesInfo": {
+      "accept": "Chúng tôi chấp nhận:"
+    }
+  },
+  "TryForFreeSection": {
+    "title": "Thử miễn phí",
+    "description": {
+      "part1": "Bạn có thể truy cập miễn phí vào Ứng ",
+      "part2": "dụng của chúng tôi thông qua đăng ký miễn phí"
+    },
+    "email-placeholder": "Email của bạn",
+    "email-invalid": "Vui lòng nhập một email hợp lệ",
+    "email-taken": "Email đã được sử dụng",
+    "email-submitted": "Email đã được gửi:",
+    "email-submit-error": "Lỗi khi gửi email:",
+    "submitting": "Đang gửi...",
+    "continue": "Tiếp tục",
+    "have-account": "Đã có tài khoản?",
+    "login": "Đăng nhập",
+    "install-description": {
+      "part1": "Nếu không, bạn có thể cài đặt",
+      "part2": "Sales Booster miễn phí ngay bây giờ"
+    },
+    "install-chrome-extension": "Cài đặt Tiện ích mở rộng Chrome",
+    "checkEmailTitle": "Thông tin",
+    "checkEmailText": "Cảm ơn! Bạn sẽ sớm nhận được email mời",
+    "checkEmailAction": "Được rồi"
+  },
+  "SaleBoosterMainSection": {
+    "description": "Người trợ lý sáng tạo cá nhân của bạn trong thế giới thương mại trực tuyến",
+    "link": "Cài đặt miễn phí",
+    "available-in": "Có sẵn trong",
+    "works-with": "Hoạt động với"
+  },
+  "HowItWorks": {
+    "title": {
+      "part1": "Cách nó",
+      "part2": "Hoạt động"
+    },
+    "step1": {
+      "name": "bước 1",
+      "title": "Cài đặt Plugin",
+      "description": "Nhấn cài đặt plugin trong trình duyệt của bạn"
+    },
+    "step2": {
+      "name": "bước 2",
+      "title1": "Mô tả Độc đáo",
+      "title2": "Đăng Ký",
+      "description1": "Tạo mô tả độc đáo",
+      "description2": "Đăng ký dịch vụ của chúng tôi hoặc đăng nhập"
+    },
+    "step3": {
+      "name": "bước 3",
+      "title": "Tăng Lưu Lượng & Bán hàng",
+      "description": "Bắt đầu làm việc và tăng lưu lượng"
+    }
+  },
+  "AiSale": {
+    "title": {
+      "part1": "Nâng cao doanh nghiệp của bạn với",
+      "part2": "các",
+      "part3": "giải pháp AI của chúng tôi!"
+    },
+    "description": "Chúng tôi tin rằng việc triển khai lưu trữ dữ liệu (sự kết hợp tổng hợp) là rất quan trọng cho sự phát triển, vì vậy chúng tôi không ngừng nỗ lực cải tiến, đồng thời, chúng tôi sẵn sàng thực hiện các thỏa thuận đôi bên cùng có lợi."
+  },
+  "SimpleUse": {
+    "title": {
+      "part1": "Rất",
+      "part2": "đơn",
+      "part3": "giản"
+    },
+    "link": "Tăng Cường Bán hàng!"
+  },
+  "Benefits": {
+    "title": {
+      "part1": "Tăng cường bán hàng",
+      "part2": "Ưu điểm"
+    },
+    "items": {
+      "item1": {
+        "title": {
+          "part1": "Sản phẩm",
+          "part2": "Tích hợp"
+        },
+        "description": "Công cụ được nhúng vào trang"
+      },
+      "item2": {
+        "title": {
+          "part1": "Tăng vị trí tìm kiếm",
+          "part2": "Google"
+        },
+        "description": "18% lưu lượng được tạo ra bởi Google"
+      },
+      "item3": {
+        "title": {
+          "part1": "Hoạt động với Amazon,",
+          "part2": "Etsy, Ebay và Shopee"
+        },
+        "description": "Hợp tác với các dịch vụ phổ biến"
+      },
+      "item4": {
+        "title": {
+          "part1": "Đã",
+          "part2": "Vượt qua AI Detector"
+        },
+        "description": "18% lưu lượng được tạo ra bởi Google"
+      },
+      "item5": {
+        "title": {
+          "part1": "Cho công cụ tìm kiếm",
+          "part2": "& tìm kiếm nội bộ"
+        },
+        "description": "Tối ưu hóa mô tả sản phẩm duy nhất"
+      },
+      "item6": {
+        "title": {
+          "part1": "Làm việc nền",
+          "part2": "trong"
+        },
+        "description": "Uống cà phê trong khi Sales Booster đang làm việc"
+      }
+    },
+    "items-footer": {
+      "item1": {
+        "title": "Yêu cầu hệ thống:",
+        "description": {
+          "part1": "Bất kỳ Trình duyệt Web nào"
+        }
+      },
+      "item2": {
+        "title": "Xếp hạng:",
+        "description": {
+          "part1": "4.5/",
+          "part2": "5"
+        }
+      },
+      "item3": {
+        "title": "Giá cả:",
+        "description": {
+          "part1": "Miễn phí"
+        }
+      },
+      "item4": {
+        "title": "Phiên bản mới nhất:",
+        "description": {
+          "part1": "2.1, 10 Tháng 1, 2024"
+        }
+      }
+    }
+  },
+  "ForCompany": {
+    "title1": {
+      "part1": "Cũng có sẵn cho các nền tảng thương mại điện tử khác",
+      "part2": ""
+    },
+    "title2": {
+      "part1": "Tăng cường Bán hàng",
+      "part2": "cho",
+      "part3": "Amazon, Etsy, Ebay, Shopee"
+    }
+  },
+  "Reviews": {
+    "title": "Đánh giá",
+    "show-more": "Hiển thị thêm",
+    "items": {
+      "item1": {
+        "title": "Alex",
+        "description": "VP bán hàng",
+        "content": "Nó loại bỏ công việc nhàm chán, biến cách chúng tôi tiếp cận khách hàng. Đây là một sự giảm nhẹ khi biết rằng chúng tôi có một nguồn thông tin đáng tin cậy, nhanh chóng về khách hàng tiềm năng."
+      },
+      "item2": {
+        "title": "Maria Thompson",
+        "description": "Môi giới bất động sản",
+        "content": "Mặt hàng này là một phần của Bộ sưu tập JSTOR"
+      },
+      "item3": {
+        "title": "Earl Rogers",
+        "description": "Thiết kế đồ họa",
+        "content": "Kể từ năm 1911, NCTE đã cung cấp một diễn đàn cho nghề nghiệp, một loạt các cơ hội cho giáo viên để tiếp tục sự phát triển chuyên môn của họ trong suốt sự nghiệp của họ, và một khuôn khổ cho sự hợp tác để giải quyết các vấn đề ảnh hưởng đến việc giảng dạy tiếng Anh. Để biết thêm thông tin, vui lòng truy cập www.ncte.org."
+      },
+      "item4": {
+        "title": "Nicholas Perez",
+        "description": "Quản lý dự án",
+        "content": "Tôi nghĩ rằng cá là những sinh vật thú vị nhất trên hành tinh. Chúng thật sự hấp dẫn. Tôi yêu thích các hình dạng, màu sắc, hành vi xã hội, mọi thứ. Tôi có thể nhìn các loài cá nhiệt đới trong hồ cá của mình hàng giờ. Thậm chí cả những con cá nhỏ bé cũng thật đẹp đẽ. Khi tôi đi thăm hồ cá của thành phố, tôi có thể dành cả buổi sáng hoặc buổi chiều để nhìn cá. Tôi không có loài cá yêu thích. Tôi phải thú nhận rằng sau khi xem bộ phim 'Finding Nemo', tôi bây giờ thích cá hề. Ngoài việc nhìn cá, tôi cũng thích ăn chúng. Cá ngừ là loại cá yêu thích của tôi, đặc biệt là cá ngừ sống. Khi tôi thăm Nhật Bản, điều đầu tiên tôi làm là đến một nhà hàng sushi. Cá sống ngon hơn nhiều so với cá nấu. Và có lẽ cũng là an toàn hơn rất nhiều."
+      },
+      "item5": {
+        "title": "Francis Edwards",
+        "description": "Chuyên gia chiến lược nội dung",
+        "content": "Hội đồng Quốc gia của Giáo viên Tiếng Anh (NCTE), một hiệp hội chuyên nghiệp phi lợi nhuận của các nhà giáo, tận dụng để cải thiện việc dạy và học tiếng Anh và ngôn ngữ nghệ thuật ở mọi cấp độ của giáo dục."
+      },
+      "item6": {
+        "title": "Vanessa Ortiz",
+        "description": "Quản trị cơ sở dữ liệu",
+        "content": "Tiếng Anh Đại học là tạp chí chuyên nghiệp dành cho giáo viên học giả đại học. CE xuất bản các bài báo về văn học, tu từ - soạn thảo, lý thuyết phê bình, lý thuyết và phương pháp sáng tạo, ngôn ngữ học, học về sự thông thạo, lý thuyết đọc, phương pháp sáng tạo, và các vấn đề chuyên môn liên quan đến việc giảng dạy tiếng Anh."
+      },
+      "item7": {
+        "title": "Thomas Phillips",
+        "description": "Nhà phân tích tài chính",
+        "content": "Đóng góp có thể hoạt động qua các ranh giới truyền thống của lĩnh vực; các tác giả đại diện cho toàn bộ loạt các loại cơ sở."
+      },
+      "item8": {
+        "title": "Patricia Martinez",
+        "description": "Kỹ sư dân dụ",
+        "content": "Mặt hàng này là một phần của Bộ sưu tập JSTOR"
+      },
+      "item9": {
+        "title": "Emma Thompson",
+        "description": "Tư vấn Tiếp thị",
+        "content": "Việc sử dụng Sales Booster đã mang lại cuộc cách mạng cho doanh nghiệp của khách hàng của tôi. Là một tư vấn tiếp thị, tôi luôn tìm kiếm các công cụ có thể mang lại kết quả rõ ràng. Các thông tin hữu ích được cung cấp bởi Sales Booster đã cho phép tôi điều chỉnh chiến lược tiếp thị của mình một cách chính xác, dẫn đến tỷ lệ chuyển đổi cao hơn và lợi nhuận đầu tư tăng cao cho khách hàng của tôi. Giao diện thân thiện với người dùng của nền tảng giúp tôi dễ dàng điều hướng, và các cập nhật dữ liệu thời gian thực đảm bảo rằng tôi luôn đưa ra quyết định dựa trên thông tin. Sales Booster đã trở thành một công cụ không thể thiếu trong bộ sưu tập của tôi, và tôi rất khuyến khích nó đến bất kỳ ai đang tìm kiếm cách tăng cường các nỗ lực bán hàng và tiếp thị của mình"
+      },
+      "item10": {
+        "title": "Samantha Lee",
+        "description": "Nhà tiếp thị tự do",
+        "content": "Sales Booster đã đóng vai trò quan trọng trong việc tối ưu hóa doanh số bán hàng trực tuyến của khách hàng của tôi. Các thông tin toàn diện và các đề xuất dễ thực hiện của nó đã dẫn đến kết quả rõ ràng. Tôi rất khuyến khích nó đến các nhà tiếp thị khác đang tìm cách đạt được kết quả cho khách hàng của họ."
+      },
+      "item11": {
+        "title": "Sarah",
+        "description": "Người bán Amazon",
+        "content": "Tôi kinh ngạc trước các kết quả mà tôi đã thấy với Sales Booster! Nó đã giúp tôi xác định các lĩnh vực cần cải thiện trong các mục sản phẩm của mình và cung cấp thông tin hữu ích để giúp tôi thực hiện các thay đổi cần thiết. Giao diện rất thân thiện và nhóm hỗ trợ phản hồi nhanh chóng và hữu ích. Tôi rất khuyến khích Sales Booster cho bất kỳ ai nghiêm túc về việc phát triển doanh nghiệp trực tuyến của họ."
+      },
+      "item12": {
+        "title": "Michael Wilson",
+        "description": "Nhà tiếp thị làm việc tự do",
+        "content": "Sales Booster đã đóng vai trò quan trọng trong việc tối ưu hóa doanh số bán hàng trực tuyến của các khách hàng của tôi. Các thông tin chi tiết và các gợi ý dễ thực hiện của nó đã dẫn đến những kết quả rõ ràng. Tôi rất khuyến khích nó đến các nhà tiếp thị đồng nghiệp đang tìm cách đạt được kết quả cho khách hàng của họ."
+      },
+      "item13": {
+        "title": "John Smith",
+        "description": "Quản lý Tiếp thị",
+        "content": "Việc sử dụng Sales Booster đã làm thay đổi trò chơi cho các chiến lược tiếp thị của chúng tôi. Các thông tin chi tiết được cung cấp bởi công cụ đã cho phép chúng tôi nhận ra các xu hướng chính và điều chỉnh chiến dịch của chúng tôi một cách phù hợp. Khả năng theo dõi các chỉ số hiệu suất theo thời gian thực đã rất quý giá trong việc tối ưu hóa chi phí quảng cáo của chúng tôi. Nhìn chung, Sales Booster đã cải thiện đáng kể ROI của chúng tôi và làm cho các nỗ lực tiếp thị của chúng tôi trở nên hiệu quả hơn."
+      },
+      "item14": {
+        "title": "Emily",
+        "description": "Chủ Doanh nghiệp nhỏ",
+        "content": "Là chủ doanh nghiệp nhỏ, tôi luôn gặp khó khăn khi cạnh tranh với các đối thủ lớn trong không gian trực tuyến. Tuy nhiên, kể từ khi triển khai Sales Booster, tôi đã nhận thấy một sự tăng đáng kể trong lưu lượng truy cập và tỷ lệ chuyển đổi trên trang web. Giao diện trực quan của nền tảng này giúp dễ dàng nhận ra các lĩnh vực cần cải thiện và triển khai các thay đổi. Tôi rất khuyến khích Sales Booster đến bất kỳ doanh nghiệp nhỏ nào đang tìm cách nâng cao sự hiện diện trực tuyến của họ."
+      },
+      "item15": {
+        "title": "Michael Brown",
+        "description": "Chuyên gia Thương mại điện tử",
+        "content": "Sales Booster đã trở thành một công cụ không thể thiếu trong bộ binh thương mại điện tử của chúng tôi. Các phân tích chi tiết được cung cấp bởi nền tảng đã cho phép chúng tôi điều chỉnh các danh sách sản phẩm của mình và cải thiện khả năng hiển thị tìm kiếm. Ngoài ra, các tính năng tối ưu hóa tự động đã tiết kiệm cho chúng tôi hàng giờ công việc thủ công. Nhìn chung, Sales Booster đã giúp chúng tôi tăng doanh số bán hàng và duy trì sự cạnh tranh."
+      },
+      "item16": {
+        "title": "Rachel Lee",
+        "description": "Người bán trên Shopee",
+        "content": "Sales Booster đã cách mạng hóa cách tôi quản lý cửa hàng Shopee của mình. Là một người bán trên Shopee, tôi luôn tìm cách cải thiện khả năng hiển thị sản phẩm và doanh số bán hàng của mình. Các phân tích toàn diện của Sales Booster cung cấp thông tin quý báu về hành vi của khách hàng và xu hướng thị trường, cho phép tôi tối ưu hóa danh sách sản phẩm của mình để tối đa hóa sự tiếp cận. Giao diện thân thiện với người dùng của nền tảng làm cho việc điều hướng và triển khai các thay đổi trở nên dễ dàng, tiết kiệm thời gian và công sức. Nhờ Sales Booster, doanh số bán hàng của tôi trên Shopee đã tăng đáng kể, và tôi rất hài lòng với kết quả đã đạt được."
+      }
+    }
+  },
+  "Amazon": {
+    "title": "Cho Amazon"
+  },
+  "Ebay": {
+    "title": "Cho Ebay"
+  },
+  "Etsy": {
+    "title": "Cho Etsy"
+  },
+  "Shopee": {
+    "title": "Cho Shopee"
+  },
+  "ShareArticle": {
+    "title": "Chia sẻ bài viết:"
+  },
+  "NotFound": {
+    "header": "Xin lỗi!",
+    "title": "Đã xảy ra sự cố",
+    "first_paragraph": "Dường như bạn đã đến một trang không tồn tại hoặc đã bị xóa. Vui lòng quay lại Trang chủ để khám phá thêm hoặc thử truy cập lại trang bạn đang tìm kiếm.",
+    "second_paragraph": "Nếu bạn tin rằng trang nên tồn tại, hãy kiểm tra lại URL hoặc thử làm mới trang.",
+    "button": "Trang chủ"
+  },
+  "Blog": {
+    "mainHeader": "Ai cần đăng ký Telegram Premium và tại sao",
+    "header": "Telegram Premium là gì",
+    "first_paragraph": {
+      "part1": "Telegram Premium là phiên bản trả phí của ứng dụng nhắn tin Telegram, được truy cập bằng cách đăng ký. Để sử dụng phiên bản chuyên nghiệp, bạn phải trả mỗi khoản phí.",
+      "part2": "Theo các nhà phát triển, một thuê bao trả phí đã được triển khai để hỗ trợ sự phát triển của trình nhắn tin. Nhờ lợi nhuận, có thể bổ sung thêm các chức năng mà người dùng đã yêu cầu từ lâu. Nhưng đồng thời, quyền truy cập lên phiên bản cơ bản sẽ vẫn miễn phí.",
+      "part3": "Để đổi lấy việc trả tiền cho Telegram Premium, người dùng sẽ có được những cơ hội nâng cao khi sử dụng trình nhắn tin và một số chip thú vị giúp phân biệt những người đăng ký cao cấp."
+    },
+    "second_paragraph": {
+      "part1": "Trên cơ sở liên tục, tổ chức sử dụng các phương tiện ban đầu dễ chịu để thỏa thuận đôi bên cùng có lợi, kinh doanh và lưu trữ dữ liệu. Nhờ các sản phẩm và dịch vụ đáng tin cậy và sáng tạo, đội ngũ nhân viên tài năng cũng như cách tiếp cận có trách nhiệm để tích lũy và đổi mới ",
+      "link1": "với tư cách là sự hợp tác với khách hàng",
+      "part2": "và các công ty nước ngoài, công ty mở ra những triển vọng máy tính mới cho thế giới. Một loạt các cải tiến luôn được cung cấp: các khoản vay dành cho doanh nghiệp nhỏ và ",
+      "link2": "doanh nghiệp vừa",
+      "part3": ", cây viễn thông, cây trong nhà và ngoài vườn dành cho những cá nhân và vật nuôi sành điệu. Chúng tôi tin rằng việc thực hiện quyền công dân toàn cầu (tăng cường cơ sở kỹ thuật) là rất quan trọng cho sự phát triển, vì vậy chúng tôi cũng vậy ",
+      "link3": "không ngừng nỗ lực cải tiến",
+      "part4": "đồng thời, mở ra những khám phá. Một trong những tổ chức hàng đầu thế giới cung cấp nhiều loại dịch vụ, bao gồm truyền hình cáp, sửa chữa trang sức và đồng hồ cũng như bảo vệ pháp lý các quyền của bạn. Mục tiêu của chúng tôi rất đơn giản: cung cấp cho bạn sự tích hợp liền mạch, thực phẩm và các thỏa thuận đôi bên cùng có lợi. Cải tiến có hệ thống, sự cởi mở của một đội ngũ thân thiện, tạo ra các thương hiệu tối ưu và giá cả hiện đại đã mang lại cho công ty sự công nhận và vai trò dẫn đầu tại thị trường Ukraine."
+    },
+    "boost": {
+      "part1": "Thúc đẩy hoạt động kinh doanh của bạn",
+      "part2": "lên tầm cao mới",
+      "part3": " với công nghệ AI tiên tiến của chúng tôi!"
+    },
+    "list": {
+      "header": "Các tùy chọn cho thông tin có thể được trình bày dưới dạng danh sách, nghĩa là thêm bản tin:",
+      "item1": "Danh sách hàng hóa hoặc dịch vụ.",
+      "item2": "Mô tả đặc điểm hoặc lợi ích của sản phẩm.",
+      "item3": "Xem lại thông tin thực tế về thương hiệu hoặc công ty.",
+      "item4": "Liệt kê mục tiêu, kết luận và những điểm quan trọng khác trong văn bản.",
+      "item5": "Thêm đánh giá."
+    },
+    "transform": "Chuyển đổi doanh nghiệp của bạn bằng các công cụ AI của chúng tôi – hãy bắt đầu ngay hôm nay!",
+    "footer": "Trên cơ sở liên tục, tổ chức sử dụng các phương tiện ban đầu dễ chịu để thỏa thuận đôi bên cùng có lợi, kinh doanh và lưu trữ dữ liệu. Nhờ các sản phẩm và dịch vụ đáng tin cậy và sáng tạo, đội ngũ nhân viên tài năng và cách tiếp cận có trách nhiệm để tích lũy và đổi mới, cũng như hợp tác với khách hàng và các công ty nước ngoài, công ty mở ra những triển vọng máy tính mới cho thế giới.",
+    "likeSection": {
+      "header": {
+        "part1": "Bạn có thể ",
+        "part2": "Cũng thích"
+      },
+      "blogs": {
+        "blog1": {
+          "header": "Ai cần đăng ký Telegram Premium",
+          "text": "Và một số giải pháp thay thế"
+        },
+        "blog2": {
+          "header": "11 dịch vụ tạo vishlist",
+          "text": "Và một số giải pháp thay thế"
+        },
+        "blog3": {
+          "header": "Yêu cầu mới của Gmail về gửi thư hàng loạt. Những quy tắc cần tuân theo"
+        },
+        "blog4": {
+          "header": "Cách biên soạn văn bản gửi thư SMS",
+          "text": "Và một số giải pháp thay thế"
+        }
+      }
+    }
+  },
+  "Contact": {
+    "header": {
+      "text": "Liên hệ ",
+      "bold": "Chúng tôi",
+      "description": "Gặp vấn đề về cấp phép, thanh toán hoặc kỹ thuật? Bạn muốn gửi phản hồi về tính năng beta? Cần chi tiết về gói Kinh doanh của chúng tôi? Hãy cho chúng tôi biết."
+    },
+    "form": {
+      "header": "Tin nhắn",
+      "email": {
+        "label": "Địa chỉ email của bạn",
+        "placeholder": "Email của bạn"
+      },
+      "select": {
+        "label": "Chủ đề",
+        "placeholder": "Chủ đề",
+        "options": {
+          "item1": "Chủ đề",
+          "item2": "Câu hỏi chung",
+          "item3": "Yêu cầu về sản phẩm",
+          "item4": "Hỗ trợ kỹ thuật",
+          "item5": "Hỗ trợ tài khoản",
+          "item6": "Lập hóa đơn và thanh toán",
+          "item7": "Phản hồi và đề xuất",
+          "item8": "Các câu hỏi khác"
+        }
+      },
+      "textarea": {
+        "label": "Mô tả đầy đủ",
+        "placeholder": "Mô tả"
+      },
+      "policy": {
+        "text": "Tôi đã đọc và đồng ý ",
+        "link_1": "Điều khoản sử dụng",
+        "and": " và ",
+        "link_2": "Chính sách",
+        "button": "Gửi"
+      },
+      "snackbar": "Cảm ơn bạn đã gửi câu hỏi, yêu cầu của bạn đã được gửi!"
+    },
+    "contacts": {
+      "header": "Liên lạc",
+      "email": {
+        "header": "E-mail",
+        "text": "hyperhub@gmail.com"
+      },
+      "phone": {
+        "header": "Điện thoại",
+        "text": "+1 985 584 25 66"
+      },
+      "address": {
+        "header": "Địa chỉ",
+        "text": "2261 Market Street #4010, San Francisco, CA 94114, USA"
+      },
+      "social": "Xã hội"
+    }
+  },
+  "try-for-free-btn": {
+    "button": "Thử miễn phí"
+  },
+  "metadata": {
+    "try-for-free": {
+      "title": "Dùng thử Sales Booster miễn phí | Tăng doanh số bán hàng của bạn với HyperHub",
+      "description": " Đưa doanh số bán hàng của bạn lên một tầm cao mới với Sales Booster từ HyperHub. Đăng ký dùng thử miễn phí ngay hôm nay và trải nghiệm sức mạnh của các giải pháp do AI điều khiển để nâng cao thành công thương mại điện tử của bạn."
+    },
+    "prices": {
+      "title": "Gói định giá | HyperHub",
+      "description": "Khám phá các gói giá linh hoạt của chúng tôi được điều chỉnh để đáp ứng nhu cầu kinh doanh của bạn. Tìm gói đăng ký hoàn hảo cho ngân sách và yêu cầu của bạn tại HyperHub."
+    },
+    "products": {
+      "title": "Sản phẩm của chúng tôi | HyperHub",
+      "description": "Khám phá một loạt các sản phẩm tiên tiến dựa trên AI được thiết kế để cách mạng hóa hoạt động kinh doanh của bạn và thúc đẩy tăng trưởng. Khám phá các giải pháp sáng tạo của chúng tôi tại HyperHub."
+    },
+    "sales-booster": {
+      "title": "Sales Booster | Tối ưu hóa bán hàng được hỗ trợ bởi AI | HyperHub",
+      "description": "Tăng doanh số thương mại điện tử của bạn với Sale Booster từ HyperHub. Giải pháp dựa trên AI của chúng tôi tối ưu hóa danh sách sản phẩm của bạn, tăng khả năng hiển thị và thúc đẩy chuyển đổi."
+    },
+    "amazon": {
+      "title": "Tối ưu hóa bán hàng trên Amazon | Sales Booster của HyperHub",
+      "description": "Nâng cao hiệu suất bán hàng trên Amazon của bạn với Sales Booster của HyperHub. Giải pháp hỗ trợ AI của chúng tôi tối ưu hóa danh sách sản phẩm, cải thiện khả năng hiển thị và tăng chuyển đổi trên nền tảng Amazon."
+    },
+    "etsy": {
+      "title": "Tối ưu hóa bán hàng Etsy | Sales Booster của HyperHub",
+      "description": "Tối đa hóa tiềm năng bán hàng Etsy của bạn với Sales Booster của HyperHub. Giải pháp dựa trên AI của chúng tôi tối ưu hóa danh sách sản phẩm, nâng cao khả năng hiển thị và tăng chuyển đổi trên nền tảng Etsy."
+    },
+    "shopee": {
+      "title": "Tối ưu hóa bán hàng Shopee | Sales Booster của HyperHub",
+      "description": "Nâng cao doanh số bán hàng trên Shopee của bạn với Sales Booster by HyperHub. Giải pháp hỗ trợ AI của chúng tôi tối ưu hóa danh sách sản phẩm, nâng cao khả năng hiển thị và thúc đẩy chuyển đổi trên nền tảng Shopee."
+    },
+    "ebay": {
+      "title": "Tối ưu hóa bán hàng trên eBay | Sales Booster của HyperHub",
+      "description": "Cải thiện hiệu suất bán hàng trên eBay của bạn với Sales Booster của HyperHub. Giải pháp dựa trên AI của chúng tôi tối ưu hóa danh sách sản phẩm, tăng khả năng hiển thị và thúc đẩy chuyển đổi trên nền tảng eBay."
+    },
+    "faq": {
+      "title": "Câu hỏi thường gặp | HyperHub",
+      "description": "Tìm câu trả lời cho các câu hỏi thường gặp về các sản phẩm và dịch vụ của HyperHub. Khám phá phần Câu hỏi thường gặp của chúng tôi để có được thông tin bạn cần."
+    },
+    "contact-us": {
+      "title": "Liên hệ với chúng tôi | HyperHub",
+      "description": "Hãy liên lạc với nhóm HyperHub. Cho dù bạn có câu hỏi, phản hồi hay thắc mắc về quan hệ đối tác, chúng tôi luôn sẵn sàng trợ giúp. Liên hệ với chúng tôi ngay hôm nay!"
+    },
+    "blogs": {
+      "title": "Blog HyperHub | Thông tin chi tiết và cập nhật mới nhất",
+      "description": "Luôn cập nhật thông tin chi tiết, cập nhật và tin tức ngành mới nhất từ HyperHub. Khám phá blog của chúng tôi để biết nội dung có giá trị về công nghệ AI, mẹo kinh doanh và hơn thế nữa."
+    },
+    "main": {
+      "title": "HyperHub - Trung tâm kinh doanh được hỗ trợ bởi AI của bạn",
+      "description": "Chào mừng bạn đến với HyperHub, trung tâm giải pháp kinh doanh AI tất cả trong một của bạn. Khai thác sức mạnh của AI để tăng cường hoạt động kinh doanh trực tuyến của bạn. Khám phá nội dung, chatbot do AI tạo và hơn thế nữa."
+    }
+  }
+}

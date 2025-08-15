@@ -1,0 +1,8 @@
+@import "../utils/mixins";
+$font-directory: "../../../../public/assets/fonts";
+
+//VelaSans
+@include font($font_directory, "VelaSans", "VelaSans-Regular", 400, "normal");
+@include font($font_directory, "VelaSans", "VelaSans-Medium", 500, "normal");
+@include font($font_directory, "VelaSans", "VelaSans-SemiBold", 600, "normal");
+@include font($font_directory, "VelaSans", "VelaSans-Bold", 700, "normal");
